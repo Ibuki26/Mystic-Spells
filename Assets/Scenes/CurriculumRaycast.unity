@@ -5703,7 +5703,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _wizard: {fileID: 1433984511}
-  areaObjectManager: {fileID: 280087590}
 --- !u!4 &902975987
 Transform:
   m_ObjectHideFlags: 0
@@ -13746,7 +13745,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3174d614df656a240a6271d161920f27, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RewardManager
-  areaManager: {fileID: 280087590}
   <EnemyContactReward>k__BackingField: -0.01
   <GoalReward>k__BackingField: 1
   <GameOverReward>k__BackingField: -1
