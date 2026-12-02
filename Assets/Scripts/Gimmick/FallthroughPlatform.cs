@@ -10,7 +10,8 @@ public class FallthroughPlatform : Gimmick
     private int _defaultLayer;
     private int _oneWayPlatformLayer;
     private bool _isFallingThrough = false;
-    private SpriteRenderer[] spriteRenderers;
+    private SpriteRenderer[] _spriteRenderers;
+    private Platform _platform;
 
     private const float FallthroughDuration = 0.5f;
 
@@ -22,7 +23,9 @@ public class FallthroughPlatform : Gimmick
         _defaultLayer = LayerMask.NameToLayer("Default");
         _oneWayPlatformLayer = LayerMask.NameToLayer("OneWayPlatform");
 
-        spriteRenderers = GetComponentsInChildren<SpriteRenderer>();
+        _spriteRenderers = GetComponentsInChildren<SpriteRenderer>();
+
+        _platform = GetComponent<Platform>();
     }
 
     public override void ResetGimmick()
@@ -48,8 +51,11 @@ public class FallthroughPlatform : Gimmick
                     var reward = RewardManager.Instance.NewGimmcikContactReward;
                     agent.AddReward(reward);
                     UIManager.Instance.AddLog($"contact new gimmick: {reward}", Color.red);
-
+                    //色を変えて触れたことを分かりやすくする
                     SetSpriteRenderersColor(Color.black);
+                    //次の足場の情報を渡す
+                    agent.HasPlatform = _platform.HasNextPlatform;
+                    agent.NextPlatform = _platform.NextPlatformPosition;
 
                     _isTouched = true;
                     return;
@@ -83,7 +89,7 @@ public class FallthroughPlatform : Gimmick
     //足場の色を指定した色に変える
     private void SetSpriteRenderersColor(Color color)
     {
-        foreach (SpriteRenderer spriteRenderer in spriteRenderers)
+        foreach (SpriteRenderer spriteRenderer in _spriteRenderers)
         {
             spriteRenderer.color = color;
         }

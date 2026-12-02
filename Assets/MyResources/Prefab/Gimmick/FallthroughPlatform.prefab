@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 5794404585008292944}
   - component: {fileID: 6817378444783740596}
   - component: {fileID: 8138225459028892078}
+  - component: {fileID: 3229445571522870268}
   m_Layer: 9
   m_Name: FallthroughPlatform
   m_TagString: Gimmick
@@ -114,6 +115,19 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9e4374fd89ba78c47be7a410c4700825, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FallthroughPlatform
+--- !u!114 &3229445571522870268
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1345004150821043533}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3ec325f0350ba3448b9496ed015793e2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Platform
+  nextPlatform: {fileID: 0}
 --- !u!1 &6970718629113401411
 GameObject:
   m_ObjectHideFlags: 0
