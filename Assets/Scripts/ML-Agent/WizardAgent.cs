@@ -12,6 +12,9 @@ public class WizardAgent : Agent, IInputActionAssetProvider
     private WizardPresenter _wizard;
     [SerializeField] private EnvironmentManager _environmentManager;
 
+    public Vector2 NextPlatform;
+    public bool HasPlatform;
+
     protected override void Awake()
     {
         base.Awake();
@@ -47,8 +50,21 @@ public class WizardAgent : Agent, IInputActionAssetProvider
 
     public override void CollectObservations(VectorSensor sensor)
     {
+        // 次の足場との相対位置
+        Vector2 relativePosition =
+            NextPlatform - new Vector2(transform.position.x, transform.position.y);
+
+        sensor.AddObservation(
+            HasPlatform ? Mathf.Clamp(relativePosition.x / 5.5f, -1f, 1f) : 0f);
+
+        sensor.AddObservation(
+            HasPlatform ? Mathf.Clamp(relativePosition.y / 1.8f, -1f, 1f) : 0f);
+        
+        //速度
+        sensor.AddObservation(_wizard.Rigidbody2D.linearVelocityX);
+        sensor.AddObservation(_wizard.Rigidbody2D.linearVelocityY);
+        //エージェントの体力、状態
         sensor.AddObservation(_wizard.Model.Status.HitPoint);
-        sensor.AddObservation(_wizard.Rigidbody2D.linearVelocity);
         sensor.AddObservation((_wizard.StateFlags & WizardStateFlags.Standing) != 0);
         sensor.AddObservation((_wizard.StateFlags & WizardStateFlags.Jumping) != 0);
         sensor.AddObservation((_wizard.StateFlags & WizardStateFlags.Casting) != 0);

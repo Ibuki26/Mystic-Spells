@@ -205,6 +205,10 @@ PrefabInstance:
       propertyPath: m_TagString
       value: Gimmick
       objectReference: {fileID: 0}
+    - target: {fileID: 3229445571522870268, guid: b96765201364344438e268d597398406, type: 3}
+      propertyPath: nextPlatform
+      value: 
+      objectReference: {fileID: 653313356}
     - target: {fileID: 3899767989378187027, guid: b96765201364344438e268d597398406, type: 3}
       propertyPath: m_LocalPosition.x
       value: 6
@@ -250,6 +254,17 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: b96765201364344438e268d597398406, type: 3}
+--- !u!114 &18032158 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3229445571522870268, guid: b96765201364344438e268d597398406, type: 3}
+  m_PrefabInstance: {fileID: 18032157}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3ec325f0350ba3448b9496ed015793e2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Platform
 --- !u!4 &46279270 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4195286206156804666, guid: 81786cbcb361e43438d4d902463d2306, type: 3}
@@ -865,6 +880,10 @@ PrefabInstance:
       propertyPath: m_TagString
       value: Gimmick
       objectReference: {fileID: 0}
+    - target: {fileID: 3229445571522870268, guid: b96765201364344438e268d597398406, type: 3}
+      propertyPath: nextPlatform
+      value: 
+      objectReference: {fileID: 18032158}
     - target: {fileID: 3899767989378187027, guid: b96765201364344438e268d597398406, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.5
@@ -910,6 +929,17 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: b96765201364344438e268d597398406, type: 3}
+--- !u!114 &119648080 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3229445571522870268, guid: b96765201364344438e268d597398406, type: 3}
+  m_PrefabInstance: {fileID: 119648079}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3ec325f0350ba3448b9496ed015793e2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Platform
 --- !u!1 &137217902
 GameObject:
   m_ObjectHideFlags: 0
@@ -3453,6 +3483,10 @@ PrefabInstance:
       propertyPath: m_TagString
       value: Gimmick
       objectReference: {fileID: 0}
+    - target: {fileID: 3229445571522870268, guid: b96765201364344438e268d597398406, type: 3}
+      propertyPath: nextPlatform
+      value: 
+      objectReference: {fileID: 1406145480}
     - target: {fileID: 3899767989378187027, guid: b96765201364344438e268d597398406, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.5
@@ -3498,6 +3532,17 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: b96765201364344438e268d597398406, type: 3}
+--- !u!114 &653313356 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3229445571522870268, guid: b96765201364344438e268d597398406, type: 3}
+  m_PrefabInstance: {fileID: 653313355}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3ec325f0350ba3448b9496ed015793e2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Platform
 --- !u!1001 &659184815
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -6098,6 +6143,10 @@ PrefabInstance:
       propertyPath: m_TagString
       value: Gimmick
       objectReference: {fileID: 0}
+    - target: {fileID: 3229445571522870268, guid: b96765201364344438e268d597398406, type: 3}
+      propertyPath: nextPlatform
+      value: 
+      objectReference: {fileID: 1542040194}
     - target: {fileID: 3899767989378187027, guid: b96765201364344438e268d597398406, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -6143,6 +6192,17 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: b96765201364344438e268d597398406, type: 3}
+--- !u!114 &952749087 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3229445571522870268, guid: b96765201364344438e268d597398406, type: 3}
+  m_PrefabInstance: {fileID: 952749086}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3ec325f0350ba3448b9496ed015793e2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Platform
 --- !u!1 &959976704
 GameObject:
   m_ObjectHideFlags: 0
@@ -9396,6 +9456,10 @@ PrefabInstance:
       propertyPath: m_TagString
       value: Gimmick
       objectReference: {fileID: 0}
+    - target: {fileID: 3229445571522870268, guid: b96765201364344438e268d597398406, type: 3}
+      propertyPath: nextPlatform
+      value: 
+      objectReference: {fileID: 952749087}
     - target: {fileID: 3899767989378187027, guid: b96765201364344438e268d597398406, type: 3}
       propertyPath: m_LocalPosition.x
       value: -5.5
@@ -9441,6 +9505,17 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: b96765201364344438e268d597398406, type: 3}
+--- !u!114 &1406145480 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3229445571522870268, guid: b96765201364344438e268d597398406, type: 3}
+  m_PrefabInstance: {fileID: 1406145479}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3ec325f0350ba3448b9496ed015793e2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Platform
 --- !u!1 &1409820719
 GameObject:
   m_ObjectHideFlags: 0
@@ -10397,6 +10472,17 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: b96765201364344438e268d597398406, type: 3}
+--- !u!114 &1542040194 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3229445571522870268, guid: b96765201364344438e268d597398406, type: 3}
+  m_PrefabInstance: {fileID: 1542040193}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3ec325f0350ba3448b9496ed015793e2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Platform
 --- !u!114 &1543228043 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 1061780154850204674, guid: 81786cbcb361e43438d4d902463d2306, type: 3}
@@ -12986,6 +13072,10 @@ PrefabInstance:
       propertyPath: m_TagString
       value: Gimmick
       objectReference: {fileID: 0}
+    - target: {fileID: 3229445571522870268, guid: b96765201364344438e268d597398406, type: 3}
+      propertyPath: nextPlatform
+      value: 
+      objectReference: {fileID: 119648080}
     - target: {fileID: 3899767989378187027, guid: b96765201364344438e268d597398406, type: 3}
       propertyPath: m_LocalPosition.x
       value: -4.5
@@ -19333,7 +19423,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6460595129420777670, guid: 208ef909b70d462419b7a14a0f9d569d, type: 3}
       propertyPath: m_BehaviorName
-      value: MysticSpellsTestToGoal8
+      value: MysticSpellsTestToGoal9
       objectReference: {fileID: 0}
     - target: {fileID: 6460595129420777670, guid: 208ef909b70d462419b7a14a0f9d569d, type: 3}
       propertyPath: m_BehaviorType
