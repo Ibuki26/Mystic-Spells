@@ -306,6 +306,7 @@ MonoBehaviour:
   - Goal
   - Ground
   - Magic
+  - Gimmick
   m_RaysPerDirection: 3
   m_MaxRayDegrees: 30
   m_SphereCastRadius: 0.5
@@ -1376,6 +1377,7 @@ MonoBehaviour:
   - Goal
   - Ground
   - Magic
+  - Gimmick
   m_RaysPerDirection: 2
   m_MaxRayDegrees: 20
   m_SphereCastRadius: 0.5
@@ -1439,6 +1441,7 @@ MonoBehaviour:
   - Goal
   - Ground
   - Magic
+  - Gimmick
   m_RaysPerDirection: 3
   m_MaxRayDegrees: 30
   m_SphereCastRadius: 0.5
@@ -2059,7 +2062,7 @@ MonoBehaviour:
     maxStep: 0
   hasUpgradedFromAgentParameters: 1
   MaxStep: 6000
-  areaObjectManager: {fileID: 0}
+  _environmentManager: {fileID: 0}
 --- !u!114 &7609718413606878169
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2909,6 +2912,7 @@ MonoBehaviour:
   - Goal
   - Ground
   - Magic
+  - Gimmick
   m_RaysPerDirection: 2
   m_MaxRayDegrees: 20
   m_SphereCastRadius: 0.5

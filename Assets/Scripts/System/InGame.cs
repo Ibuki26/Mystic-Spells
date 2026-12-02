@@ -12,18 +12,19 @@ public class InGame : MonoBehaviour
         _wizard.ManualStart();
         UIManager.Instance.ManualStart();
         _areaObjectManager = AreaObjectManager.Instance;
-        _areaObjectManager.EnemyManualStart();
+        _areaObjectManager.EnemiesManualStart();
+        _areaObjectManager.GimmicksManualStart();
     }
 
     void Update()
     {
         _wizard.ManualUpdate();
-        _areaObjectManager.EnemyManualUpdate();
+        _areaObjectManager.EnemiesManualUpdate();
     }
 
     private void FixedUpdate()
     {
         _wizard.ManualFixedUpdate();
-        _areaObjectManager.EnemyManualFixedUpdate();
+        _areaObjectManager.EnemiesManualFixedUpdate();
     }
 }

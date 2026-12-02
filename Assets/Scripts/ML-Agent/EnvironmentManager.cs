@@ -1,8 +1,10 @@
 using UnityEngine;
 
 //カリキュラム学習でステージ内のオブジェクトを制御するクラス
-public class EnvironmentManager
+public class EnvironmentManager: MonoBehaviour
 {
+    [SerializeField] private GoalFlag goalFlag;
+
     public void SetEnvironmentByLesson(int lesson)
     {
         var areaObjectManager = AreaObjectManager.Instance;
@@ -40,6 +42,28 @@ public class EnvironmentManager
                 areaObjectManager.SetBlocksActive(false);
                 break;
             //対応数値以外が出た時の対応
+            default:
+                Debug.LogWarning($"未対応のレッスン番号です: {lesson}");
+                break;
+        }
+    }
+
+    public void SetGoalFlagPosition(int lesson)
+    {
+        switch (lesson)
+        {
+            case 0:
+                goalFlag.transform.position = new Vector3(63f, -3f, 0f);
+                break;
+            case 1:
+                goalFlag.transform.position = new Vector3(64f, 1.1f, 0f);
+                break;
+            case 2:
+                goalFlag.transform.position = new Vector3(78f, 7f, 0f);
+                break;
+            case 3:
+                goalFlag.transform.position = new Vector3(134f, 10f, 0f);
+                break;
             default:
                 Debug.LogWarning($"未対応のレッスン番号です: {lesson}");
                 break;
