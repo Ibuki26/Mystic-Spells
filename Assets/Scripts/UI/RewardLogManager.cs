@@ -1,4 +1,5 @@
 using TMPro;
+using Unity.MLAgents;
 using UnityEngine;
 
 public class RewardLogManager : MonoBehaviour
@@ -23,6 +24,7 @@ public class RewardLogManager : MonoBehaviour
     //エピソードが終わったことを通知
     public void ResetLog()
     {
-        AddLog("-----start episode-----", Color.white);
+        int currentLesson = Mathf.RoundToInt(Academy.Instance.EnvironmentParameters.GetWithDefault("Lesson", 0));
+        AddLog($"-----start episode {currentLesson}-----", Color.white);
     }
 }

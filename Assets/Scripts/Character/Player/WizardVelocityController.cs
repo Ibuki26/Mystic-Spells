@@ -15,7 +15,7 @@ public class WizardVelocityController
     //落下中の重力
     private const float FallGravity = 25f;
     //地上にいるときのy方向の速度
-    private const float GroundStickVelocity = 0f;
+    private const float GroundStickVelocity = -1f;
     //ジャンプ中にボタンを離したときジャンプカットする値
     private const float JumpCutRatio = 0.5f;
 

@@ -7,7 +7,7 @@ public class AreaObjectManager : SingletonMonoBehaviour<AreaObjectManager>
     [SerializeField] GoalFlag goalFlag;
 
     //シーン内のEnemyPresenterのManualStart関数を呼ぶ
-    public void EnemyManualStart()
+    public void EnemiesManualStart()
     {
         if (areaObjectGroups != null && areaObjectGroups.Length > 0)
         {
@@ -20,7 +20,7 @@ public class AreaObjectManager : SingletonMonoBehaviour<AreaObjectManager>
     }
 
     //シーン内のEnemyPresenterのManualUpdate関数を呼ぶ
-    public void EnemyManualUpdate()
+    public void EnemiesManualUpdate()
     {
         if (areaObjectGroups != null && areaObjectGroups.Length > 0)
         {
@@ -33,7 +33,7 @@ public class AreaObjectManager : SingletonMonoBehaviour<AreaObjectManager>
     }
 
     //シーン内のEnemyPresenterのManualFixedUpdate関数を呼ぶ
-    public void EnemyManualFixedUpdate()
+    public void EnemiesManualFixedUpdate()
     {
         if (areaObjectGroups != null && areaObjectGroups.Length > 0)
         {
@@ -41,6 +41,19 @@ public class AreaObjectManager : SingletonMonoBehaviour<AreaObjectManager>
             {
                 if (group != null)
                     group.EnemiesManualFixedUpdate();
+            }
+        }
+    }
+
+    //シーン内のGimmcikのManualStart関数を呼ぶ
+    public void GimmicksManualStart()
+    {
+        if (areaObjectGroups != null && areaObjectGroups.Length > 0)
+        {
+            foreach (var group in areaObjectGroups)
+            {
+                if (group != null)
+                    group.GimmicksManualStart();
             }
         }
     }
@@ -121,7 +134,7 @@ public class AreaObjectManager : SingletonMonoBehaviour<AreaObjectManager>
 
         return count;
     }
-    /*
+    
     //シーン内のギミックの数を返す
     public int GetGimmickCount()
     {
@@ -132,5 +145,4 @@ public class AreaObjectManager : SingletonMonoBehaviour<AreaObjectManager>
 
         return count;
     }
-    */
 }

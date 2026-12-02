@@ -10,18 +10,26 @@ public class WizardAgent : Agent, IInputActionAssetProvider
     private Vector3 _startPosition;
     private PlayerInput _playerInput;
     private WizardPresenter _wizard;
-    private EnvironmentManager _environmentManager;
+    [SerializeField] private EnvironmentManager _environmentManager;
 
     protected override void Awake()
     {
+        base.Awake();
         _playerInput = GetComponent<PlayerInput>();
+    }
+
+    public override void Heuristic(in ActionBuffers actionsOut)
+    {
+        Debug.Log("Heuristic called");
     }
 
     public override void Initialize()
     {
         _startPosition = transform.position;
         _wizard = GetComponent<WizardPresenter>();
-        _environmentManager = new EnvironmentManager();
+
+        // Academyのステップ開始イベントを登録
+        Academy.Instance.AgentPreStep += OnAcademyPreStep;
     }
 
     public override void OnEpisodeBegin()
@@ -31,7 +39,10 @@ public class WizardAgent : Agent, IInputActionAssetProvider
         AreaObjectManager.Instance.ResetGroup();
         UIManager.Instance.ResetUI();
         //レッスン数値の取得
-        
+        int currentLesson = Mathf.RoundToInt(Academy.Instance.EnvironmentParameters.GetWithDefault("Lesson", 0));
+        _environmentManager.SetEnvironmentByLesson(0);
+        //_environmentManager.SetGoalFlagPosition(currentLesson);
+        _environmentManager.SetGoalFlagPosition(3);
     }
 
     public override void CollectObservations(VectorSensor sensor)
@@ -44,12 +55,20 @@ public class WizardAgent : Agent, IInputActionAssetProvider
         sensor.AddObservation((_wizard.StateFlags & WizardStateFlags.Invincible) != 0);
         sensor.AddObservation((_wizard.StateFlags & WizardStateFlags.TouchingCeiling) != 0);
     }
-    
-    public override void OnActionReceived(ActionBuffers actions)
-    {
-        AddReward(-1 / MaxStep); 
-    }
 
+    private void OnAcademyPreStep(int stepCount)
+    {
+        AddReward(-1f / MaxStep);
+    }
+    
+    private void OnDestroy()
+    {
+        if (Academy.IsInitialized)
+        {
+            Academy.Instance.AgentPreStep -= OnAcademyPreStep;
+        }
+    }
+    
     public (InputActionAsset, IInputActionCollection2) GetInputActionAsset()
     {
         _playerInput = GetComponent<PlayerInput>();

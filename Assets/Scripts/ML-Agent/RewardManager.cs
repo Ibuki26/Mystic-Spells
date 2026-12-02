@@ -16,7 +16,7 @@ public class RewardManager : SingletonMonoBehaviour<RewardManager>
     //private EnvironmentParameters _envParams;
     private int _enemyCount = 0;
     private int _itemCount = 0;
-    //private int _gimmickCount = 0;
+    private int _gimmickCount = 0;
 
     private AreaObjectManager _areaObjectManager;
 
@@ -32,6 +32,8 @@ public class RewardManager : SingletonMonoBehaviour<RewardManager>
         Debug.Log($"enemy: {_enemyCount}");
         _itemCount = _areaObjectManager.GetItemCount();
         Debug.Log($"item: {_itemCount}");
+        _gimmickCount = _areaObjectManager.GetGimmickCount();
+        Debug.Log($"gimmcik: {_gimmickCount}");
     }
 
     //敵の数を集計し、EnemyDefeatRewardの値を計算する
@@ -51,14 +53,13 @@ public class RewardManager : SingletonMonoBehaviour<RewardManager>
         ItemCollectReward = 1f / _itemCount;
         Debug.Log($"ItemCollectReward: {ItemCollectReward}");
     }
-    /*
+    
     //ギミックの数を集計し、NewGimmcikContactRewardの値を計算する
     private void SetNewGimmcikContactReward()
     {
-        _gimmickCount = areaManager.GetGimmickCount();
+        _gimmickCount = _areaObjectManager.GetGimmickCount();
         Debug.Log($"gimmick: {_gimmickCount}");
         NewGimmcikContactReward = 1f / _gimmickCount;
         Debug.Log($"NewGimmcikContactReward: {NewGimmcikContactReward}");
     }
-    */
 }

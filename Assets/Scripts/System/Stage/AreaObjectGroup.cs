@@ -6,8 +6,8 @@ public class AreaObjectGroup : MonoBehaviour
 {
     [SerializeField] private EnemyPresenter[] enemies;
     [SerializeField] private Item[] items;
+    [SerializeField] private Gimmick[] gimmicks;
     [SerializeField] private GameObject[] blocks;
-    //[SerializeField] private Gimmick[] gimmicks;
 
     //エリア内のEnemyPresenterのManualStart関数を呼ぶ
     public void EnemiesManualStart()
@@ -48,6 +48,19 @@ public class AreaObjectGroup : MonoBehaviour
         }
     }
 
+    //エリア内のGimmickのManualStart関数を呼ぶ
+    public void GimmicksManualStart()
+    {
+        if (gimmicks != null && gimmicks.Length > 0)
+        {
+            foreach (var gimmick in gimmicks)
+            {
+                if (gimmick != null)
+                    gimmick.ManualStart();
+            }
+        }
+    }
+
     //ステージ内のオブジェクトの初期化
     public void ResetObjects()
     {
@@ -69,13 +82,12 @@ public class AreaObjectGroup : MonoBehaviour
                     item.ResetItem();
             }
         }
-        /*
+        
         if(gimmicks != null && gimmicks.Length > 0)
         {
             foreach (var gimmick in gimmicks)
                 gimmick.ResetGimmick();
         }
-        */
     }
 
     //エリア内の敵キャラクターのアクティブ状態を設定する
@@ -124,5 +136,5 @@ public class AreaObjectGroup : MonoBehaviour
     public int GetItemCount() => items.Length;
 
     //エリア内のギミックの数を返す
-    //public int GetGimmickCount() => gimmicks.Length;
+    public int GetGimmickCount() => gimmicks.Length;
 }
