@@ -11,7 +11,7 @@ public class RewardManager : SingletonMonoBehaviour<RewardManager>
     //•ñV‚ªƒV[ƒ“‚Ì“à—e‚É‚æ‚Á‚Ä•Ï‚í‚é
     public float EnemyDefeatReward { get; private set; } = 0.01f;
     public float ItemCollectReward { get; private set; } = 0.01f;
-    public float NewGimmcikContactReward { get; private set; } = 0.01f;
+    public float NewGimmcikContactReward { get; private set; } = 0.05f;
 
     //private EnvironmentParameters _envParams;
     private int _enemyCount = 0;

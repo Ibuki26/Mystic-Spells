@@ -11,9 +11,14 @@ public class WizardAgent : Agent, IInputActionAssetProvider
     private PlayerInput _playerInput;
     private WizardPresenter _wizard;
     [SerializeField] private EnvironmentManager _environmentManager;
+    [SerializeField] private GoalFlag _goalFlag;
+    [SerializeField] private int AreaNumX;
+    [SerializeField] private int AreaNumY;
 
-    public Vector2 NextPlatform;
-    public bool HasPlatform;
+    [HideInInspector] public Vector2 NextPlatform;
+    [HideInInspector] public bool HasPlatform;
+
+    [SerializeField] private ShowRelative showRelative;
 
     protected override void Awake()
     {
@@ -39,26 +44,46 @@ public class WizardAgent : Agent, IInputActionAssetProvider
     {
         transform.position = _startPosition;
         _wizard.ResetWizard();
+        NextPlatform = Vector2.zero;
+        HasPlatform = false;
+        
         AreaObjectManager.Instance.ResetGroup();
         UIManager.Instance.ResetUI();
         //レッスン数値の取得
         int currentLesson = Mathf.RoundToInt(Academy.Instance.EnvironmentParameters.GetWithDefault("Lesson", 0));
         _environmentManager.SetEnvironmentByLesson(0);
-        //_environmentManager.SetGoalFlagPosition(currentLesson);
-        _environmentManager.SetGoalFlagPosition(3);
+        _environmentManager.SetGoalFlagPosition(currentLesson);
+        //_environmentManager.SetGoalFlagPosition(3);
     }
 
     public override void CollectObservations(VectorSensor sensor)
     {
+        Vector2 relativeGoal = _goalFlag.transform.position - transform.position;
+        //Vector2 stageSize = _goalFlag.transform.position - _startPosition;
+
+        var goalX = Mathf.Clamp(relativeGoal.x / (16f * AreaNumX), -1f, 1f);
+        sensor.AddObservation(
+            goalX);
+
+        var goalY = Mathf.Clamp(relativeGoal.y / (10f * AreaNumY), -1f, 1f);
+        sensor.AddObservation(
+            goalY);
+
         // 次の足場との相対位置
         Vector2 relativePosition =
             NextPlatform - new Vector2(transform.position.x, transform.position.y);
 
+        var platformX = Mathf.Clamp(relativePosition.x / 16f, -1f, 1f);
         sensor.AddObservation(
-            HasPlatform ? Mathf.Clamp(relativePosition.x / 5.5f, -1f, 1f) : 0f);
+            HasPlatform ? platformX : 0f);
 
+        var platformY = Mathf.Clamp(relativePosition.y / 10f, -1f, 1f);
         sensor.AddObservation(
-            HasPlatform ? Mathf.Clamp(relativePosition.y / 1.8f, -1f, 1f) : 0f);
+            HasPlatform ? platformY: 0f);
+
+        sensor.AddObservation(HasPlatform);
+
+        //showRelative.ShowText(new Vector2(goalX, goalY), new Vector2(platformX, platformY));
         
         //速度
         sensor.AddObservation(_wizard.Rigidbody2D.linearVelocityX);
