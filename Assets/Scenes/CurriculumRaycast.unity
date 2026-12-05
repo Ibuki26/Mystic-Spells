@@ -1095,8 +1095,7 @@ MonoBehaviour:
   - {fileID: 1412373646}
   - {fileID: 1531510374}
   - {fileID: 1349970918}
-  gimmicks:
-  - {fileID: 774724188}
+  gimmicks: []
   blocks:
   - {fileID: 1410454910}
   - {fileID: 937736574}
@@ -1195,7 +1194,7 @@ Transform:
   m_GameObject: {fileID: 208558488}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 78, y: 7, z: 0}
+  m_LocalPosition: {x: 58.5, y: 6.5, z: 0}
   m_LocalScale: {x: 2, y: 2, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -4801,17 +4800,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 3899767989378187027, guid: b96765201364344438e268d597398406, type: 3}
   m_PrefabInstance: {fileID: 1161454344}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &774724188 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 8138225459028892078, guid: b96765201364344438e268d597398406, type: 3}
-  m_PrefabInstance: {fileID: 1161454344}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9e4374fd89ba78c47be7a410c4700825, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::FallthroughPlatform
 --- !u!4 &777331897 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 3899767989378187027, guid: b96765201364344438e268d597398406, type: 3}
@@ -6670,17 +6658,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 3899767989378187027, guid: b96765201364344438e268d597398406, type: 3}
   m_PrefabInstance: {fileID: 1626654734}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &1008725150 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 8138225459028892078, guid: b96765201364344438e268d597398406, type: 3}
-  m_PrefabInstance: {fileID: 1626654734}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9e4374fd89ba78c47be7a410c4700825, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::FallthroughPlatform
 --- !u!114 &1018464986 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 1061780154850204674, guid: 81786cbcb361e43438d4d902463d2306, type: 3}
@@ -7608,7 +7585,9 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 3229445571522870268, guid: b96765201364344438e268d597398406, type: 3}
+    - {fileID: 8138225459028892078, guid: b96765201364344438e268d597398406, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -8612,7 +8591,9 @@ PrefabInstance:
       propertyPath: m_StaticEditorFlags
       value: 2147483647
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 3229445571522870268, guid: b96765201364344438e268d597398406, type: 3}
+    - {fileID: 8138225459028892078, guid: b96765201364344438e268d597398406, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -11175,7 +11156,9 @@ PrefabInstance:
       propertyPath: m_StaticEditorFlags
       value: 2147483647
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 3229445571522870268, guid: b96765201364344438e268d597398406, type: 3}
+    - {fileID: 8138225459028892078, guid: b96765201364344438e268d597398406, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -11837,8 +11820,7 @@ MonoBehaviour:
   - {fileID: 853382548}
   - {fileID: 1060423210}
   - {fileID: 1940940716}
-  gimmicks:
-  - {fileID: 2067154451}
+  gimmicks: []
   blocks:
   - {fileID: 1764632677}
   - {fileID: 2017747354}
@@ -12022,9 +12004,7 @@ MonoBehaviour:
   - {fileID: 1826225232}
   - {fileID: 1601674483}
   - {fileID: 1166814423}
-  gimmicks:
-  - {fileID: 2128228653}
-  - {fileID: 1008725150}
+  gimmicks: []
   blocks: []
 --- !u!1001 &1715164909
 PrefabInstance:
@@ -13089,7 +13069,9 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 8138225459028892078, guid: b96765201364344438e268d597398406, type: 3}
+    - {fileID: 3229445571522870268, guid: b96765201364344438e268d597398406, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -14291,17 +14273,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 3899767989378187027, guid: b96765201364344438e268d597398406, type: 3}
   m_PrefabInstance: {fileID: 1822601104}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &2067154451 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 8138225459028892078, guid: b96765201364344438e268d597398406, type: 3}
-  m_PrefabInstance: {fileID: 1822601104}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9e4374fd89ba78c47be7a410c4700825, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::FallthroughPlatform
 --- !u!4 &2067329014 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 1214859082661035513, guid: bed19bd45a6fa7e48ab654cd78114d40, type: 3}
@@ -14452,17 +14423,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 3899767989378187027, guid: b96765201364344438e268d597398406, type: 3}
   m_PrefabInstance: {fileID: 1318383032}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &2128228653 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 8138225459028892078, guid: b96765201364344438e268d597398406, type: 3}
-  m_PrefabInstance: {fileID: 1318383032}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9e4374fd89ba78c47be7a410c4700825, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::FallthroughPlatform
 --- !u!1001 &2143476080
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -19598,7 +19558,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6460595129420777670, guid: 208ef909b70d462419b7a14a0f9d569d, type: 3}
       propertyPath: m_BehaviorName
-      value: MysticSpellsTestToGoal10
+      value: MysticSpellsTestToGoal16
       objectReference: {fileID: 0}
     - target: {fileID: 6460595129420777670, guid: 208ef909b70d462419b7a14a0f9d569d, type: 3}
       propertyPath: m_BehaviorType
@@ -19610,7 +19570,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6460595129420777670, guid: 208ef909b70d462419b7a14a0f9d569d, type: 3}
       propertyPath: m_BrainParameters.VectorObservationSize
-      value: 13
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 6460595129420777670, guid: 208ef909b70d462419b7a14a0f9d569d, type: 3}
       propertyPath: m_BrainParameters.VectorActionSize.Array.size

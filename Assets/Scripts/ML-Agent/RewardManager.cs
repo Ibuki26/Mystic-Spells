@@ -11,7 +11,7 @@ public class RewardManager : SingletonMonoBehaviour<RewardManager>
     //報酬がシーンの内容によって変わる
     public float EnemyDefeatReward { get; private set; } = 0.01f;
     public float ItemCollectReward { get; private set; } = 0.01f;
-    public float NewGimmcikContactReward { get; private set; } = 0.05f;
+    public float NewGimmcikContactReward { get; private set; }
 
     //private EnvironmentParameters _envParams;
     private int _enemyCount = 0;
@@ -27,13 +27,11 @@ public class RewardManager : SingletonMonoBehaviour<RewardManager>
         //_envParams = Academy.Instance.EnvironmentParameters;
         //SetEnemyDefeatReward();
         //SetItemCollectReward();
-        //SetNewGimmcikContactReward();
+        SetNewGimmcikContactReward();
         _enemyCount = _areaObjectManager.GetEnemyCount();
         Debug.Log($"enemy: {_enemyCount}");
         _itemCount = _areaObjectManager.GetItemCount();
         Debug.Log($"item: {_itemCount}");
-        _gimmickCount = _areaObjectManager.GetGimmickCount();
-        Debug.Log($"gimmcik: {_gimmickCount}");
     }
 
     //敵の数を集計し、EnemyDefeatRewardの値を計算する

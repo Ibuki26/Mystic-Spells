@@ -56,10 +56,10 @@ public class EnvironmentManager: MonoBehaviour
                 goalFlag.transform.position = new Vector3(63f, -3f, 0f);
                 break;
             case 1:
-                goalFlag.transform.position = new Vector3(64f, 1.1f, 0f);
+                goalFlag.transform.position = new Vector3(69.5f, 2.9f, 0f);
                 break;
             case 2:
-                goalFlag.transform.position = new Vector3(78f, 7f, 0f);
+                goalFlag.transform.position = new Vector3(58.5f, 6.5f, 0f);
                 break;
             case 3:
                 goalFlag.transform.position = new Vector3(134f, 10f, 0f);

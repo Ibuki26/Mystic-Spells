@@ -40,6 +40,8 @@ public class WizardPresenter : MonoBehaviour
     private const float DamgaCooldownTime = 0.15f;
     private const float CastingTime = 0.30f;
 
+    public bool FallPlaform;
+
     //Debug用
     public WizardStateFlags StateFlags => _stateFlags;
     public WizardModel Model => _model;
@@ -105,6 +107,7 @@ public class WizardPresenter : MonoBehaviour
         _castingTimer = new Timer();
 
         _agent = GetComponent<WizardAgent>();
+        FallPlaform = true;
     }
 
     public void ManualUpdate()
@@ -126,6 +129,8 @@ public class WizardPresenter : MonoBehaviour
         UpdateStandingFlag();
         HandleLanding();
         UpdateCeilingFlag();
+
+        CheckGroundToAgent();
 
         var context = new WizardVelocityContext(_rb2d.linearVelocity, _jumpRequested, _jumpRelesed, _model, _xAxis, _stateFlags);
         _rb2d.linearVelocity = _velocityController.UpdateVelocity(context);
@@ -355,5 +360,22 @@ public class WizardPresenter : MonoBehaviour
         // 魔法の設定とコマンドを初期化
         _config = new ShotMagicConfig(_configData);
         _castCommand = new ShotMagicCommand(new ShotMagicFactory());
+
+        FallPlaform = true;
+    }
+
+    private void CheckGroundToAgent()
+    {
+        if (FallPlaform) return;
+
+       var result =  _groundChecker.TryGetGroundTag("Ground");
+        if (result)
+        {
+            //_agent.HasPlatform = false;
+            //_agent.NextPlatform = Vector2.zero ;
+            _agent.AddReward(-0.01f);
+            UIManager.Instance.AddLog($"Fall Platform: {-0.01}", Color.blue);
+            FallPlaform = true;
+        }
     }
 }

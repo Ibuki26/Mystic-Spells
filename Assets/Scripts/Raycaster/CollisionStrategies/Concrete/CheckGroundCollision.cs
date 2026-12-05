@@ -65,4 +65,43 @@ public class CheckGroundCollision : BaseCheckCollision
         ClearBuffer();
         return false;
     }
+
+    //Tag‚ðŠm”F‚·‚é
+    public bool TryGetGroundTag(string tag)
+    {
+        var bounds = _collider.bounds;
+        Vector2 start = GetRaycastStart(bounds, DummyDirection);
+        Vector2 raycastDirection = GetDirection(DummyDirection);
+
+        _raycastPositions = GetRaycastPositions(bounds, start);
+
+        for (int i = 0; i < _raycastPositions.Length; i++)
+        {
+            int count = Physics2D.Raycast(
+                _raycastPositions[i],
+                raycastDirection,
+                _contactFilter,
+                _hitBuffers,
+                _raycastDistance);
+
+            Debug.DrawRay(
+                _raycastPositions[i],
+                raycastDirection * _raycastDistance,
+                Color.red);
+
+            if (count != 0 &&
+                IsHitValid(bounds, _hitBuffers[0], DummyDirection))
+            {
+                bool result = _hitBuffers[0].collider.CompareTag(tag);
+
+                ClearBuffer();
+
+                if (result)
+                    return true;
+            }
+        }
+
+        ClearBuffer();
+        return false;
+    }
 }

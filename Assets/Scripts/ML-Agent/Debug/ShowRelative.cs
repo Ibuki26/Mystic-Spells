@@ -14,4 +14,9 @@ public class ShowRelative : MonoBehaviour
     {
         m_TextMeshProUGUI.SetText(goal + "\n" + platform);
     }
+
+    public void ShowText(bool has, Vector2 platform)
+    {
+        m_TextMeshProUGUI.SetText(has + "\n" + platform);
+    }
 }

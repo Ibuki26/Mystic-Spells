@@ -37,9 +37,14 @@ public class FallthroughPlatform : Gimmick
     private void OnCollisionStay2D(Collision2D collision)
     {
         {
-            if (_isTouched) return;
-
             if (!collision.gameObject.TryGetComponent<WizardAgent>(out var agent)) return;
+            //Ÿ‚Ì‘«ê‚Ìî•ñ‚ğ“n‚·
+            agent.HasPlatform = _platform.HasNextPlatform;
+            agent.NextPlatform = _platform.NextPlatformPosition;
+            if (!collision.gameObject.TryGetComponent<WizardPresenter>(out var wizard)) return;
+            wizard.FallPlaform = false;
+
+            if (_isTouched) return;
 
             // ã‚©‚ç’…’n‚µ‚½ê‡‚Ì‚İ•ñV‚ğ—^‚¦‚é
             for (int i = 0; i < collision.contactCount; i++)
@@ -53,9 +58,6 @@ public class FallthroughPlatform : Gimmick
                     UIManager.Instance.AddLog($"contact new gimmick: {reward}", Color.red);
                     //F‚ğ•Ï‚¦‚ÄG‚ê‚½‚±‚Æ‚ğ•ª‚©‚è‚â‚·‚­‚·‚é
                     SetSpriteRenderersColor(Color.black);
-                    //Ÿ‚Ì‘«ê‚Ìî•ñ‚ğ“n‚·
-                    agent.HasPlatform = _platform.HasNextPlatform;
-                    agent.NextPlatform = _platform.NextPlatformPosition;
 
                     _isTouched = true;
                     return;

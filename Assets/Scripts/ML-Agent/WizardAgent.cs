@@ -83,7 +83,7 @@ public class WizardAgent : Agent, IInputActionAssetProvider
 
         sensor.AddObservation(HasPlatform);
 
-        //showRelative.ShowText(new Vector2(goalX, goalY), new Vector2(platformX, platformY));
+        //showRelative.ShowText(HasPlatform, new Vector2(platformX, platformY));
         
         //‘¬“x
         sensor.AddObservation(_wizard.Rigidbody2D.linearVelocityX);
@@ -92,9 +92,9 @@ public class WizardAgent : Agent, IInputActionAssetProvider
         sensor.AddObservation(_wizard.Model.Status.HitPoint);
         sensor.AddObservation((_wizard.StateFlags & WizardStateFlags.Standing) != 0);
         sensor.AddObservation((_wizard.StateFlags & WizardStateFlags.Jumping) != 0);
-        sensor.AddObservation((_wizard.StateFlags & WizardStateFlags.Casting) != 0);
-        sensor.AddObservation((_wizard.StateFlags & WizardStateFlags.Invincible) != 0);
-        sensor.AddObservation((_wizard.StateFlags & WizardStateFlags.TouchingCeiling) != 0);
+        //sensor.AddObservation((_wizard.StateFlags & WizardStateFlags.Casting) != 0);
+        //sensor.AddObservation((_wizard.StateFlags & WizardStateFlags.Invincible) != 0);
+        //sensor.AddObservation((_wizard.StateFlags & WizardStateFlags.TouchingCeiling) != 0);
     }
 
     private void OnAcademyPreStep(int stepCount)
