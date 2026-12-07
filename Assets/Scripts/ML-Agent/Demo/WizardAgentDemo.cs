@@ -26,11 +26,32 @@ public class WizardAgentDemo : WizardAgentBase
         // 降りる
         discreteActions[1] = Input.GetKey(KeyCode.S) ? 1 : 0;
     }
-
+    
     protected override void InitializeWizard()
     {
         _wizard = GetComponent<WizardPresenterDemo>();
+
+        // Academyのステップ開始イベントを登録
+        Academy.Instance.AgentPreStep += OnAcademyPreStep;
     }
+    
+    private void OnAcademyPreStep(int stepCount)
+    {
+        if (StepCount >= MaxStep - 1)
+        {
+            FinishEpisode();
+            return;
+        }
+    }
+
+    private void OnDestroy()
+    {
+        if (Academy.IsInitialized)
+        {
+            Academy.Instance.AgentPreStep -= OnAcademyPreStep;
+        }
+    }
+
     protected override void ResetWizard()
     {
         _wizard.ResetWizard();

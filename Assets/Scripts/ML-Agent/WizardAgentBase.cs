@@ -44,13 +44,14 @@ public abstract class WizardAgentBase : Agent
         AreaObjectManager.Instance.ResetGroup();
         UIManager.Instance.ResetUI();
 
-        int currentLesson = Mathf.RoundToInt(
-            Academy.Instance.EnvironmentParameters.GetWithDefault("Lesson", 0));
+        //int currentLesson = Mathf.RoundToInt(Academy.Instance.EnvironmentParameters.GetWithDefault("Lesson", 0));
 
         //_environmentManager.SetEnvironmentByLesson(currentLesson);
         _environmentManager.SetEnvironmentByLesson(1);
         //_environmentManager.SetGoalFlagPosition(currentLesson);
-        _environmentManager.SetGoalFlagPosition(3);
+        //_environmentManager.SetGoalFlagPosition(3);
+
+        AgentEpisodeStats.Instance.ResetStats();
     }
 
     public override void CollectObservations(VectorSensor sensor)
@@ -80,7 +81,7 @@ public abstract class WizardAgentBase : Agent
         sensor.AddObservation(HasPlatform ? platformY : 0f);
         sensor.AddObservation(HasPlatform);
 
-        showRelative.ShowText(new Vector2(goalX, goalY), new Vector2(platformX, platformY));
+        //showRelative.ShowText(new Vector2(goalX, goalY), new Vector2(platformX, platformY));
 
         // ‘¬“x
         sensor.AddObservation(WizardRigidbody.linearVelocityX);
@@ -98,5 +99,17 @@ public abstract class WizardAgentBase : Agent
         //sensor.AddObservation((_wizard.StateFlags & WizardStateFlags.Casting) != 0);
         //sensor.AddObservation((_wizard.StateFlags & WizardStateFlags.Invincible) != 0);
         //sensor.AddObservation((_wizard.StateFlags & WizardStateFlags.TouchingCeiling) != 0);
+    }
+
+    public void FinishEpisode()
+    {
+        Debug.Log("Finish Episode");
+        AgentEpisodeStats.Instance.SetRemainingHitPoint(
+            WizardModel.Status.HitPoint
+        );
+
+        AgentEpisodeStats.Instance.SetStepsToGoal(StepCount);
+
+        AgentEpisodeStats.Instance.SaveStatsToCsv();
     }
 }

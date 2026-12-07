@@ -22,6 +22,25 @@ public class FallthroughPlatform : MonoBehaviour
         _oneWayPlatformLayer = LayerMask.NameToLayer("OneWayPlatform");
     }
 
+    private void OnCollisionEnter2D(Collision2D collision)
+    {
+        {
+            if (!collision.gameObject.TryGetComponent<WizardAgentBase>(out var agent)) return;
+
+            if (!collision.gameObject.TryGetComponent<WizardPresenterBase>(out var wizard)) return;
+
+            // ã‚©‚ç’…’n‚µ‚½ê‡‚Ì‚İ•ñV‚ğ—^‚¦‚é
+            for (int i = 0; i < collision.contactCount; i++)
+            {
+                ContactPoint2D contact = collision.GetContact(i);
+                if (contact.normal.y < -0.5f && transform.position.y < collision.transform.position.y)
+                {
+                    AgentEpisodeStats.Instance.CountFallthroughPlatformContact();
+                }
+            }
+        }
+    }
+
     public async UniTask Fallthrough()
     {
         if (_isFallingThrough) return;
@@ -42,5 +61,7 @@ public class FallthroughPlatform : MonoBehaviour
         gameObject.layer = _oneWayPlatformLayer;
 
         _isFallingThrough = false;
+
+        AgentEpisodeStats.Instance.CountFallthroughPlatformDrop();
     }
 }

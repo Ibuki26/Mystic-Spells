@@ -24,11 +24,13 @@ public class DropArea : MonoBehaviour
             var reward = RewardManager.Instance.FallIntoHoleReward;
             agent.AddReward(reward);
             UIManager.Instance.AddLog($"fall into hole: {reward}", Color.blue);
+
+            AgentEpisodeStats.Instance.CountPitFall();
         }
 
         if (collision.gameObject.TryGetComponent<EnemyPresenter>(out var enemy))
         {
-            //スコアの加点とEnemyの破棄
+            //Enemyの破棄
             Destroy(enemy);
         }
     }
