@@ -5,6 +5,8 @@ using System.Text;
 //エージェントのステージ攻略情報を記録するクラス
 public class AgentEpisodeStats : SingletonMonoBehaviour<AgentEpisodeStats>
 {
+    [SerializeField] private bool logOn;
+
     [SerializeField] private bool HasReachedGoal; //ゴール到達したか
     [SerializeField] private int RemainingHitPoint; //残りHP
     [SerializeField] private int TotalDamageTaken; //総合被ダメージ量
@@ -59,41 +61,44 @@ public class AgentEpisodeStats : SingletonMonoBehaviour<AgentEpisodeStats>
     // CSVファイルに攻略情報を記録する
     public void SaveStatsToCsv()
     {
-        bool fileExists = File.Exists(_filePath);
-
-        using (StreamWriter writer = new StreamWriter(
-            _filePath,
-            true,
-            new UTF8Encoding(true)))
+        if (logOn)
         {
-            // ファイルが存在しない場合は項目名を記録
-            if (!fileExists)
+            bool fileExists = File.Exists(_filePath);
+
+            using (StreamWriter writer = new StreamWriter(
+                _filePath,
+                true,
+                new UTF8Encoding(true)))
             {
+                // ファイルが存在しない場合は項目名を記録
+                if (!fileExists)
+                {
+                    writer.WriteLine(
+                        "HasReachGoal," +
+                        "RemainingHitPoint," +
+                        "TotalDamageTaken," +
+                        "FallCount," +
+                        "StepsToGoal," +
+                        "FallthroughPlatformContactCount," +
+                        "PlatformContactCount," +
+                        "JumpCount," +
+                        "FallthroughPlatformDropCount"
+                    );
+                }
+
+                // 各変数の値を1行に記録
                 writer.WriteLine(
-                    "HasReachGoal," +
-                    "RemainingHitPoint," +
-                    "TotalDamageTaken," +
-                    "FallCount," +
-                    "StepsToGoal," +
-                    "FallthroughPlatformContactCount," +
-                    "PlatformContactCount," +
-                    "JumpCount," +
-                    "FallthroughPlatformDropCount"
+                    $"{HasReachedGoal}," +
+                    $"{RemainingHitPoint}," +
+                    $"{TotalDamageTaken}," +
+                    $"{FallCount}," +
+                    $"{StepsToGoal}," +
+                    $"{FallthroughPlatformContactCount}," +
+                    $"{PlatformContactCount}," +
+                    $"{JumpCount}," +
+                    $"{FallthroughPlatformDropCount}"
                 );
             }
-
-            // 各変数の値を1行に記録
-            writer.WriteLine(
-                $"{HasReachedGoal}," +
-                $"{RemainingHitPoint}," +
-                $"{TotalDamageTaken}," +
-                $"{FallCount}," +
-                $"{StepsToGoal}," +
-                $"{FallthroughPlatformContactCount}," +
-                $"{PlatformContactCount}," +
-                $"{JumpCount}," +
-                $"{FallthroughPlatformDropCount}"
-            );
         }
 
         CountEpisode();
