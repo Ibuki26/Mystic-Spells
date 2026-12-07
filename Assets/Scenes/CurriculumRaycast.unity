@@ -19508,6 +19508,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1929866026319078878, guid: 208ef909b70d462419b7a14a0f9d569d, type: 3}
+      propertyPath: Record
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1929866026319078878, guid: 208ef909b70d462419b7a14a0f9d569d, type: 3}
+      propertyPath: DemonstrationName
+      value: MysticSpellsTest
+      objectReference: {fileID: 0}
     - target: {fileID: 3000637524958449560, guid: 208ef909b70d462419b7a14a0f9d569d, type: 3}
       propertyPath: m_TagString
       value: Untagged
@@ -19558,11 +19566,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6460595129420777670, guid: 208ef909b70d462419b7a14a0f9d569d, type: 3}
       propertyPath: m_BehaviorName
-      value: MysticSpellsTestToGoal16
+      value: MysticSpellsTestToGoal19
       objectReference: {fileID: 0}
     - target: {fileID: 6460595129420777670, guid: 208ef909b70d462419b7a14a0f9d569d, type: 3}
       propertyPath: m_BehaviorType
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6460595129420777670, guid: 208ef909b70d462419b7a14a0f9d569d, type: 3}
       propertyPath: m_BrainParameters.VectorActionSpaceType

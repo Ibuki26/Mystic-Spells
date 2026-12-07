@@ -6,7 +6,7 @@ using UnityEngine;
 //À‘•ƒNƒ‰ƒX‚Í–‚–@‚Ìí—Ş‚²‚Æ‚Ì‹““®‚ğ‚Â
 public interface ICastCommand
 {
-    public void Execute(IMagicConfig config, CastContext castContext, WizardAgent agent);
+    public void Execute(IMagicConfig config, CastContext castContext, WizardAgentBase agent);
 
     public bool UpdateCooldown(float deltaTime);
 

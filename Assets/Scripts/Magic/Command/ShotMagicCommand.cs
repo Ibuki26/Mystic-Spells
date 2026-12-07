@@ -14,7 +14,7 @@ public class ShotMagicCommand : ICastCommand
     }
 
     //ˆø”‚ğContext‚É‚·‚é‚©‚à
-    public void Execute(IMagicConfig config, CastContext castContext, WizardAgent agent)
+    public void Execute(IMagicConfig config, CastContext castContext, WizardAgentBase agent)
     {
         //‰¹º
         //UI•\¦

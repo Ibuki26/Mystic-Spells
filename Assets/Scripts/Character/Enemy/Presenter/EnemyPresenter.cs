@@ -95,7 +95,7 @@ public abstract class EnemyPresenter : MonoBehaviour, IActivationAreaReceiver
         _damageCooldownTimer.StartTimer(DamageCooldownTime);
     }
 
-    private void Die(int direction, WizardAgent agent)
+    private void Die(int direction, WizardAgentBase agent)
     {
         _isActivated = false;
 
@@ -172,7 +172,7 @@ public abstract class EnemyPresenter : MonoBehaviour, IActivationAreaReceiver
         var parent = collision.transform.parent;
         if (parent == null) return;
 
-        if(parent.TryGetComponent<WizardPresenter>(out var wizard))
+        if(parent.TryGetComponent<WizardPresenterBase>(out var wizard))
         {
             var context = new DamageContext(
                 _model.Status.Strength,
@@ -185,7 +185,7 @@ public abstract class EnemyPresenter : MonoBehaviour, IActivationAreaReceiver
         }
 
         //敵キャラクターがエージェントに触れたら負の報酬
-        if(parent.TryGetComponent<WizardAgent>(out var agent))
+        if(parent.TryGetComponent<WizardAgentBase>(out var agent))
         {
             var reward = RewardManager.Instance.EnemyContactReward;
             agent.AddReward(reward);

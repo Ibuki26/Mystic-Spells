@@ -8,7 +8,7 @@ public class GoalFlag : MonoBehaviour
     {
         if (_isGoalReached) return;
 
-        if(collision.TryGetComponent<WizardPresenter>(out var wizard))
+        if(collision.TryGetComponent<WizardPresenterBase>(out var wizard))
         {
             _isGoalReached = true;
             //ƒS[ƒ‹ˆ—

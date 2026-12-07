@@ -4,7 +4,7 @@ using UnityEngine;
 
 public class InGame : MonoBehaviour
 {
-    [SerializeField] private WizardPresenter _wizard;
+    [SerializeField] private WizardPresenterBase _wizard;
     private AreaObjectManager _areaObjectManager;
 
     void Start()

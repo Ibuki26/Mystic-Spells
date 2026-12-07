@@ -9,8 +9,8 @@ public abstract class Item : MonoBehaviour
     {
         if (_isCollected) return;
 
-        if (!collision.TryGetComponent<WizardAgent>(out var agent)) return;
-        if (!collision.TryGetComponent<WizardPresenter>(out var wizard)) return;
+        if (!collision.TryGetComponent<WizardAgentBase>(out var agent)) return;
+        if (!collision.TryGetComponent<WizardPresenterBase>(out var wizard)) return;
 
         _isCollected = true;
 
@@ -23,7 +23,7 @@ public abstract class Item : MonoBehaviour
     }
 
     //‚»‚ê‚¼‚ê‚ÌƒAƒCƒeƒ€‚ÌŒø‰Ê‚ğŒp³æ‚Å‘‚­
-    protected abstract void Execute(WizardPresenter wizard);
+    protected abstract void Execute(WizardPresenterBase wizard);
 
     //‰Šú‰»
     public void ResetItem()

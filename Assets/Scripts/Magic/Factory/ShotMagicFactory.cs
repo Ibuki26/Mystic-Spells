@@ -5,7 +5,7 @@ using UnityEngine;
 //ShotŒ^–‚–@‚ğ¶¬‚·‚éFactoryƒNƒ‰ƒX
 public class ShotMagicFactory
 {
-    public void Create(ShotMagicConfig config, Vector3 position, int strength, int direction, WizardAgent agent)
+    public void Create(ShotMagicConfig config, Vector3 position, int strength, int direction, WizardAgentBase agent)
     {
         var instance = Object.Instantiate(config.Prefab, position, Quaternion.identity);
 

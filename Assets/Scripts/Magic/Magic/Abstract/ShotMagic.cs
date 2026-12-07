@@ -11,7 +11,7 @@ public abstract class ShotMagic : MonoBehaviour, IMagic<ShotMagicInitContext>
     protected Timer _durationTimer;
     protected bool _isDestoryed = false;
     protected bool _stopAutoDestory = false;
-    protected WizardAgent _agent;
+    protected WizardAgentBase _agent;
 
     public int Power => _power;
 

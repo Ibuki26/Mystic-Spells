@@ -7,9 +7,9 @@ public readonly struct DamageContext
     public int Direction { get; }
     public DamageType Type { get; }
 
-    public WizardAgent Agent { get; }
+    public WizardAgentBase Agent { get; }
 
-    public DamageContext(int strength, int power, int direction, DamageType type, WizardAgent agent)
+    public DamageContext(int strength, int power, int direction, DamageType type, WizardAgentBase agent)
     {
         Strength = strength;
         Power = power;

@@ -6,7 +6,7 @@ using TMPro;
 
 public class ShowWizardStateFlags : MonoBehaviour
 {
-    [SerializeField] private WizardPresenter _wizard;
+    [SerializeField] private WizardPresenterBase _wizard;
     [SerializeField] private WizardStateFlags _wantToShowState;
     private TextMeshProUGUI _textMesh;
 

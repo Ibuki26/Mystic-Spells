@@ -6,7 +6,7 @@ using UniRx;
 
 public class HitPointViewer : MonoBehaviour
 {
-    [SerializeField] private WizardPresenter _wizard;
+    [SerializeField] private WizardPresenterBase _wizard;
     private TextMeshProUGUI _textMesh;
 
     public void Initialize()

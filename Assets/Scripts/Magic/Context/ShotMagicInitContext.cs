@@ -10,9 +10,9 @@ public readonly struct ShotMagicInitContext
     public float Speed { get; }
     public int Direction { get; }
     public float Duration { get; }
-    public WizardAgent Agent { get; }
+    public WizardAgentBase Agent { get; }
 
-    public ShotMagicInitContext( int power, int strength, float speed,int direction, float duration, WizardAgent agent)
+    public ShotMagicInitContext( int power, int strength, float speed,int direction, float duration, WizardAgentBase agent)
     {
         Speed = speed;
         Power = power;

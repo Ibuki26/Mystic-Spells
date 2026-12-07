@@ -9,7 +9,7 @@ public class DropArea : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
-        if (collision.gameObject.TryGetComponent<WizardPresenter>(out var wizard))
+        if (collision.gameObject.TryGetComponent<WizardPresenterBase>(out var wizard))
         {
             //プレイヤーを指定の位置に戻し、ダメージを与える
             //カメラの位置を移動する
@@ -19,7 +19,7 @@ public class DropArea : MonoBehaviour
             wizard.TakeDamage(context);
         }
 
-        if(collision.gameObject.TryGetComponent<WizardAgent>(out var agent))
+        if(collision.gameObject.TryGetComponent<WizardAgentBase>(out var agent))
         {
             var reward = RewardManager.Instance.FallIntoHoleReward;
             agent.AddReward(reward);
