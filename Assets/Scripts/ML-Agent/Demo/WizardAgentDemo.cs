@@ -37,6 +37,8 @@ public class WizardAgentDemo : WizardAgentBase
     
     private void OnAcademyPreStep(int stepCount)
     {
+        areaStayStepsCounter.CountAreaStayStep();
+
         if (StepCount >= MaxStep - 1)
         {
             FinishEpisode();

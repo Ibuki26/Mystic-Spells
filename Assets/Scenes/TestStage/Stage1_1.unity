@@ -3358,6 +3358,62 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 720974430}
   m_CullTransparentMesh: 1
+--- !u!1 &736118396
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 736118398}
+  - component: {fileID: 736118397}
+  m_Layer: 0
+  m_Name: AreaStayStepsCounter
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 2147483647
+  m_IsActive: 1
+--- !u!114 &736118397
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 736118396}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6af19dcdc2450ad42bb0bf99dc78a1f3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AreaStayStepsCounter
+  logOn: 1
+  _cameraAreas:
+  - {fileID: 1714877517}
+  - {fileID: 147092590}
+  - {fileID: 1742868710}
+  - {fileID: 906153065}
+  - {fileID: 1566686341}
+  - {fileID: 889437676}
+  - {fileID: 429748591}
+  - {fileID: 1683332168}
+  - {fileID: 1728259125}
+  _controller: {fileID: 519420033}
+--- !u!4 &736118398
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 736118396}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &747118431 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 1061780154850204674, guid: 81786cbcb361e43438d4d902463d2306, type: 3}
@@ -8447,6 +8503,10 @@ PrefabInstance:
       propertyPath: _environmentManager
       value: 
       objectReference: {fileID: 374160172}
+    - target: {fileID: 4347469407589423710, guid: 04b8e016db78ae74fb1909b7a6d78fd9, type: 3}
+      propertyPath: areaStayStepsCounter
+      value: 
+      objectReference: {fileID: 736118397}
     - target: {fileID: 6310637493660529330, guid: 04b8e016db78ae74fb1909b7a6d78fd9, type: 3}
       propertyPath: m_Model
       value: 
@@ -8763,6 +8823,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3a8836b553367454d85a67631e83a9ec, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AgentEpisodeStats
+  logOn: 1
   HasReachedGoal: 0
   RemainingHitPoint: 0
   TotalDamageTaken: 0
@@ -14328,6 +14389,7 @@ SceneRoots:
   - {fileID: 1843902278}
   - {fileID: 374160173}
   - {fileID: 1637363923}
+  - {fileID: 736118398}
   - {fileID: 64937903}
   - {fileID: 1200201788}
   - {fileID: 278421401}

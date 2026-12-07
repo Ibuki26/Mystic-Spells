@@ -1,5 +1,4 @@
 using UnityEngine;
-using static UnityEngine.GraphicsBuffer;
 
 public class CameraController : MonoBehaviour
 {
@@ -12,6 +11,8 @@ public class CameraController : MonoBehaviour
     [SerializeField] private CameraArea _currentArea;
 
     [SerializeField] private LayerMask _cameraAreaLayerMask;
+
+    public CameraArea CurrentArea => _currentArea;
 
     public void SetArea(CameraArea area)
     {

@@ -14,9 +14,15 @@ EditorBuildSettings:
   - enabled: 0
     path: Assets/Scenes/CurriculumRaycast.unity
     guid: bff1f3b7bab926948988dcd663588906
-  - enabled: 1
+  - enabled: 0
     path: Assets/Scenes/Demo.unity
     guid: b70767d2364c9ac409ad2b71165114fe
+  - enabled: 1
+    path: Assets/Scenes/TestStage/Stage1_1.unity
+    guid: ffd4b000df380004f8993a8b672f9347
+  - enabled: 0
+    path: Assets/Scenes/TestStage/Stage2.unity
+    guid: 2ff6ff3d8046e1749b40fd91982da130
   m_configObjects:
     com.unity.dt.app-ui: {fileID: 11400000, guid: 1b1c20d82303e4b5781c3ef50ac1449f, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 1bf1e6fd3a9dedb478deafa8933da81f, type: 3}

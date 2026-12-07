@@ -13,6 +13,7 @@ public abstract class WizardAgentBase : Agent
     [SerializeField] private int AreaNumY;
 
     [SerializeField] private ShowRelative showRelative;
+    [SerializeField] protected AreaStayStepsCounter areaStayStepsCounter;
 
     [HideInInspector] public Vector2 NextPlatform;
     [HideInInspector] public bool HasPlatform;
@@ -51,6 +52,8 @@ public abstract class WizardAgentBase : Agent
         //_environmentManager.SetGoalFlagPosition(currentLesson);
         //_environmentManager.SetGoalFlagPosition(3);
 
+        areaStayStepsCounter.ResetStats();
+
         AgentEpisodeStats.Instance.ResetStats();
     }
 
@@ -80,8 +83,8 @@ public abstract class WizardAgentBase : Agent
         sensor.AddObservation(HasPlatform ? platformX : 0f);
         sensor.AddObservation(HasPlatform ? platformY : 0f);
         sensor.AddObservation(HasPlatform);
-
-        showRelative.ShowText(new Vector2(goalX, goalY), new Vector2(platformX, platformY));
+ 
+        //showRelative.ShowText(new Vector2(goalX, goalY), new Vector2(platformX, platformY));
 
         // ‘¬“x
         sensor.AddObservation(WizardRigidbody.linearVelocityX);
@@ -109,6 +112,8 @@ public abstract class WizardAgentBase : Agent
         );
 
         AgentEpisodeStats.Instance.SetStepsToGoal(StepCount);
+
+        areaStayStepsCounter.SaveStatsToCsv();
 
         AgentEpisodeStats.Instance.SaveStatsToCsv();
     }
