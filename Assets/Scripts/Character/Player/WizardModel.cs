@@ -121,6 +121,9 @@ public class WizardModel
     {
         int damage = _damageStrategy.CalculateDamage(context, _status.Defense);
         _status.SetHitPoint(_status.HitPoint - damage);
+
+        AgentEpisodeStats.Instance.AddTotalDamageTaken(damage);
+
         _hitPointChanged.OnNext(_status.HitPoint);
     }
 

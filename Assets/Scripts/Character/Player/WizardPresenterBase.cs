@@ -190,6 +190,8 @@ public abstract class WizardPresenterBase : MonoBehaviour
 
             _stateFlags |= WizardStateFlags.Jumping;
             _jumpRequested = false;
+
+            AgentEpisodeStats.Instance.CountJump();
         }
     }
 
@@ -303,6 +305,7 @@ public abstract class WizardPresenterBase : MonoBehaviour
         Agent.AddReward(reward);
         UIManager.Instance.AddLog($"Game Clear: {reward}", Color.red);
 
+        Agent.FinishEpisode();
         Agent.EndEpisode();
     }
 
@@ -313,6 +316,7 @@ public abstract class WizardPresenterBase : MonoBehaviour
         Agent.AddReward(reward);
         UIManager.Instance.AddLog($"Game Over: {reward}", Color.blue);
 
+        Agent.FinishEpisode();
         Agent.EndEpisode();
     }
 

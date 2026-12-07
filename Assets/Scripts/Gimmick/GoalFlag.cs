@@ -11,6 +11,7 @@ public class GoalFlag : MonoBehaviour
         if(collision.TryGetComponent<WizardPresenterBase>(out var wizard))
         {
             _isGoalReached = true;
+            AgentEpisodeStats.Instance.ReachGoal();
             //ƒS[ƒ‹ˆ—
             wizard.GameClear();
         }

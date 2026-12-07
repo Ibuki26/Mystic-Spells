@@ -33,6 +33,12 @@ public class WizardAgent : WizardAgentBase, IInputActionAssetProvider
 
     private void OnAcademyPreStep(int stepCount)
     {
+        if (StepCount >= MaxStep - 1)
+        {
+            FinishEpisode();
+            return;
+        }
+
         AddReward(-1f / MaxStep);
     }
     
