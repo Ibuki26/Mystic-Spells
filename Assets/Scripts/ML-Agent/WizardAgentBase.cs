@@ -81,7 +81,7 @@ public abstract class WizardAgentBase : Agent
         sensor.AddObservation(HasPlatform ? platformY : 0f);
         sensor.AddObservation(HasPlatform);
 
-        //showRelative.ShowText(new Vector2(goalX, goalY), new Vector2(platformX, platformY));
+        showRelative.ShowText(new Vector2(goalX, goalY), new Vector2(platformX, platformY));
 
         // ‘¬“x
         sensor.AddObservation(WizardRigidbody.linearVelocityX);
