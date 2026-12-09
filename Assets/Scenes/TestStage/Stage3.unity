@@ -1148,6 +1148,7 @@ MonoBehaviour:
   - {fileID: 1846688060}
   - {fileID: 395902492}
   gimmicks:
+  - {fileID: 774724191}
   - {fileID: 1509527501}
   - {fileID: 2136160819}
   - {fileID: 1020044157}
@@ -1470,6 +1471,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 84271730642e538409e27b695f42a20c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Coin
+--- !u!1 &234138488 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1345004150821043533, guid: b96765201364344438e268d597398406, type: 3}
+  m_PrefabInstance: {fileID: 1161454344}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &248104937
 GameObject:
   m_ObjectHideFlags: 0
@@ -5571,6 +5577,19 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 3899767989378187027, guid: b96765201364344438e268d597398406, type: 3}
   m_PrefabInstance: {fileID: 1161454344}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &774724191
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 234138488}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3ec325f0350ba3448b9496ed015793e2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Platform
+  nextPlatform: {fileID: 2136160819}
 --- !u!4 &777331897 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 3899767989378187027, guid: b96765201364344438e268d597398406, type: 3}
@@ -8216,7 +8235,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 1345004150821043533, guid: b96765201364344438e268d597398406, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 774724191}
   m_SourcePrefab: {fileID: 100100000, guid: b96765201364344438e268d597398406, type: 3}
 --- !u!1001 &1165752142
 PrefabInstance:
