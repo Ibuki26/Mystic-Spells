@@ -3428,7 +3428,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3a8836b553367454d85a67631e83a9ec, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AgentEpisodeStats
-  logOn: 0
+  logOn: 1
   HasReachedGoal: 0
   RemainingHitPoint: 0
   TotalDamageTaken: 0
@@ -5742,7 +5742,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6af19dcdc2450ad42bb0bf99dc78a1f3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AreaStayStepsCounter
-  logOn: 0
+  logOn: 1
   _cameraAreas:
   - {fileID: 1714877517}
   - {fileID: 147092590}
@@ -6428,6 +6428,14 @@ PrefabInstance:
       propertyPath: areaStayStepsCounter
       value: 
       objectReference: {fileID: 987393226}
+    - target: {fileID: 6310637493660529330, guid: 04b8e016db78ae74fb1909b7a6d78fd9, type: 3}
+      propertyPath: m_Model
+      value: 
+      objectReference: {fileID: 5022602860645237092, guid: 0d154d6d6baf8eb438c092a7a6b6545f, type: 3}
+    - target: {fileID: 6310637493660529330, guid: 04b8e016db78ae74fb1909b7a6d78fd9, type: 3}
+      propertyPath: m_BehaviorType
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 7603180622045464606, guid: 04b8e016db78ae74fb1909b7a6d78fd9, type: 3}
       propertyPath: m_Name
       value: WizardDemo
