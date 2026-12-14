@@ -18,6 +18,8 @@ public abstract class WizardAgentBase : Agent
     [HideInInspector] public Vector2 NextPlatform;
     [HideInInspector] public bool HasPlatform;
 
+    private GoalPositionSelecter positionSelecter;
+
     // éqÉNÉâÉXÇÃPresenterÇ©ÇÁèÓïÒÇéÊìæÇ∑ÇÈ
     protected abstract WizardModel WizardModel { get; }
     protected abstract Rigidbody2D WizardRigidbody { get; }
@@ -31,6 +33,7 @@ public abstract class WizardAgentBase : Agent
     {
         _startPosition = transform.position;
         InitializeWizard();
+        positionSelecter = GetComponent<GoalPositionSelecter>();
     }
 
     public override void OnEpisodeBegin()
@@ -45,12 +48,13 @@ public abstract class WizardAgentBase : Agent
         AreaObjectManager.Instance.ResetGroup();
         UIManager.Instance.ResetUI();
 
-        //int currentLesson = Mathf.RoundToInt(Academy.Instance.EnvironmentParameters.GetWithDefault("Lesson", 0));
+        int currentLesson = Mathf.RoundToInt(Academy.Instance.EnvironmentParameters.GetWithDefault("Lesson", 0));
+        _environmentManager.SetEnvironmentByLesson(currentLesson);
+        //_environmentManager.SetEnvironmentByLesson(0);
 
-        //_environmentManager.SetEnvironmentByLesson(currentLesson);
-        _environmentManager.SetEnvironmentByLesson(1);
-        //_environmentManager.SetGoalFlagPosition(currentLesson);
-        //_environmentManager.SetGoalFlagPosition(3);
+        var random = Random.Range(0, 4);
+        //var random = positionSelecter.GetRandomIndex();
+        _environmentManager.SetGoalFlagPosition(random);
 
         areaStayStepsCounter.ResetStats();
 

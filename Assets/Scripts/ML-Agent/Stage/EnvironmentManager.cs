@@ -48,24 +48,24 @@ public class EnvironmentManager: MonoBehaviour
         }
     }
 
-    public void SetGoalFlagPosition(int lesson)
+    public void SetGoalFlagPosition(int random)
     {
-        switch (lesson)
+        switch (random)
         {
             case 0:
-                goalFlag.transform.position = new Vector3(63f, -3f, 0f);
+                goalFlag.transform.position = new Vector3(43f, 7f, 0f);
                 break;
             case 1:
-                goalFlag.transform.position = new Vector3(69.5f, 2.9f, 0f);
+                goalFlag.transform.position = new Vector3(43f, -13f, 0f);
                 break;
             case 2:
-                goalFlag.transform.position = new Vector3(58.5f, 6.5f, 0f);
+                goalFlag.transform.position = new Vector3(-59f, 7f, 0f);
                 break;
             case 3:
-                goalFlag.transform.position = new Vector3(134f, 10f, 0f);
+                goalFlag.transform.position = new Vector3(-59f, -13f, 0f);
                 break;
             default:
-                Debug.LogWarning($"未対応のレッスン番号です: {lesson}");
+                Debug.LogWarning($"未対応のレッスン番号です: {random}");
                 break;
         }
     }

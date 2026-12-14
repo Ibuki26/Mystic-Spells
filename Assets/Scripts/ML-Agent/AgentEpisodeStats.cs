@@ -16,6 +16,7 @@ public class AgentEpisodeStats : SingletonMonoBehaviour<AgentEpisodeStats>
     [SerializeField] private int PlatformContactCount; //Platfromに触れた回数
     [SerializeField] private int JumpCount; //ジャンプ回数
     [SerializeField] private int FallthroughPlatformDropCount; //FallthroughPlatformから降りた回数
+    [SerializeField] private int DropPlatfromCount; //Platformクラスを持った足場から落ちた回数
 
     private string _filePath;
     private const int MaxEpisodeCount = 100;
@@ -30,6 +31,7 @@ public class AgentEpisodeStats : SingletonMonoBehaviour<AgentEpisodeStats>
     public void CountPlatformContact() => PlatformContactCount++;
     public void CountJump() => JumpCount++;
     public void CountFallthroughPlatformDrop() => FallthroughPlatformDropCount++;
+    public void CountDropPlatfromCount() => DropPlatfromCount++;
 
     protected override void Awake()
     {
@@ -56,6 +58,7 @@ public class AgentEpisodeStats : SingletonMonoBehaviour<AgentEpisodeStats>
         PlatformContactCount = 0;
         JumpCount = 0;
         FallthroughPlatformDropCount = 0;
+        DropPlatfromCount = 0;
     }
 
     // CSVファイルに攻略情報を記録する
@@ -82,7 +85,8 @@ public class AgentEpisodeStats : SingletonMonoBehaviour<AgentEpisodeStats>
                         "FallthroughPlatformContactCount," +
                         "PlatformContactCount," +
                         "JumpCount," +
-                        "FallthroughPlatformDropCount"
+                        "FallthroughPlatformDropCount," +
+                        "DropPlatformCount"
                     );
                 }
 
@@ -96,7 +100,8 @@ public class AgentEpisodeStats : SingletonMonoBehaviour<AgentEpisodeStats>
                     $"{FallthroughPlatformContactCount}," +
                     $"{PlatformContactCount}," +
                     $"{JumpCount}," +
-                    $"{FallthroughPlatformDropCount}"
+                    $"{FallthroughPlatformDropCount}," +
+                    $"{DropPlatfromCount}"
                 );
             }
         }

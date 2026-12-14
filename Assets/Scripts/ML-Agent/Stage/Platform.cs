@@ -57,6 +57,8 @@ public class Platform : Gimmick
                     UIManager.Instance.AddLog($"contact new gimmick: {reward}", Color.red);
                     //色を変えて触れたことを分かりやすくする
                     SetSpriteRenderersColor(Color.black);
+                    //Platformクラスに触れた回数を計測
+                    AgentEpisodeStats.Instance.CountDropPlatfromCount();
 
                     _isTouched = true;
                     return;
