@@ -46,12 +46,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Unity.ML-Agents::Unity.MLAgents.Sensors.RayPerceptionSensorComponent2D
   m_SensorName: Right
   m_DetectableTags:
-  - Enemy
-  - Item
-  - Goal
   - Ground
-  - Magic
-  - Gimmick
+  - Platform
+  - Fallthrough
+  - Goal
   m_RaysPerDirection: 3
   m_MaxRayDegrees: 30
   m_SphereCastRadius: 0.5
@@ -141,12 +139,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Unity.ML-Agents::Unity.MLAgents.Sensors.RayPerceptionSensorComponent2D
   m_SensorName: Top
   m_DetectableTags:
-  - Enemy
-  - Item
-  - Goal
   - Ground
-  - Magic
-  - Gimmick
+  - Platform
+  - Fallthrough
+  - Goal
   m_RaysPerDirection: 2
   m_MaxRayDegrees: 20
   m_SphereCastRadius: 0.5
@@ -479,12 +475,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Unity.ML-Agents::Unity.MLAgents.Sensors.RayPerceptionSensorComponent2D
   m_SensorName: Left
   m_DetectableTags:
-  - Enemy
-  - Item
-  - Goal
   - Ground
-  - Magic
-  - Gimmick
+  - Platform
+  - Fallthrough
+  - Goal
   m_RaysPerDirection: 3
   m_MaxRayDegrees: 30
   m_SphereCastRadius: 0.5
@@ -1271,12 +1265,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Unity.ML-Agents::Unity.MLAgents.Sensors.RayPerceptionSensorComponent2D
   m_SensorName: Bottom
   m_DetectableTags:
-  - Enemy
-  - Item
-  - Goal
   - Ground
-  - Magic
-  - Gimmick
+  - Platform
+  - Fallthrough
+  - Goal
   m_RaysPerDirection: 2
   m_MaxRayDegrees: 20
   m_SphereCastRadius: 0.5
@@ -2349,6 +2341,7 @@ MonoBehaviour:
   AreaNumX: 9
   AreaNumY: 2
   showRelative: {fileID: 0}
+  areaStayStepsCounter: {fileID: 0}
   NextPlatform: {x: 0, y: 0}
   HasPlatform: 0
 --- !u!114 &2846087974668538768
