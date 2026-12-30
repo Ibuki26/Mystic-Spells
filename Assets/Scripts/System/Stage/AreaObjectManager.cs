@@ -83,8 +83,12 @@ public class AreaObjectManager : SingletonMonoBehaviour<AreaObjectManager>
             {
                 if (group != null)
                     group.SetEnemiesActive(value);
+                else
+                    Debug.Log("Error 2");
             }
         }
+        else
+            Debug.Log("Error 1");
     }
 
     //シーン内のアイテムのアクティブ状態を設定する

@@ -8,7 +8,6 @@ public class EnvironmentManager: MonoBehaviour
     public void SetEnvironmentByLesson(int lesson)
     {
         var areaObjectManager = AreaObjectManager.Instance;
-
         switch (lesson)
         {
             //ƒS[ƒ‹‚Ì‚İ

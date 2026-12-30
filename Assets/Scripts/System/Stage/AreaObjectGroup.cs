@@ -99,8 +99,12 @@ public class AreaObjectGroup : MonoBehaviour
             {
                 if (enemy != null)
                     enemy.gameObject.SetActive(value);
+                else
+                    Debug.Log("Error 4");
             }
         }
+        else
+            Debug.Log("Error 3");
     }
 
     //エリア内のアイテムのアクティブ状態を設定する

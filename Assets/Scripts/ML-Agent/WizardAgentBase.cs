@@ -46,7 +46,10 @@ public abstract class WizardAgentBase : Agent
 
         NextPlatform = Vector2.zero;
         HasPlatform = false;
-
+        
+        AreaObjectManager.Instance.ResetGroup();
+        UIManager.Instance.ResetUI();
+        
         int currentLesson = Mathf.RoundToInt(Academy.Instance.EnvironmentParameters.GetWithDefault("Lesson", 0));
         //_environmentManager.SetEnvironmentByLesson(currentLesson);
         _environmentManager.SetEnvironmentByLesson(4);
@@ -55,9 +58,6 @@ public abstract class WizardAgentBase : Agent
         //random = selecter.GetRandomIndex();
         //_environmentManager.SetGoalFlagPosition(currentLesson);
         
-        AreaObjectManager.Instance.ResetGroup();
-        UIManager.Instance.ResetUI();
-
         areaStayStepsCounter.ResetStats();
 
         AgentEpisodeStats.Instance.ResetStats();
