@@ -203,7 +203,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1345004150821043533, guid: b96765201364344438e268d597398406, type: 3}
       propertyPath: m_TagString
-      value: Gimmick
+      value: Platform
       objectReference: {fileID: 0}
     - target: {fileID: 3899767989378187027, guid: b96765201364344438e268d597398406, type: 3}
       propertyPath: m_LocalPosition.x
@@ -817,7 +817,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1345004150821043533, guid: b96765201364344438e268d597398406, type: 3}
       propertyPath: m_TagString
-      value: Gimmick
+      value: Platform
       objectReference: {fileID: 0}
     - target: {fileID: 3899767989378187027, guid: b96765201364344438e268d597398406, type: 3}
       propertyPath: m_LocalPosition.x
@@ -3259,7 +3259,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1345004150821043533, guid: b96765201364344438e268d597398406, type: 3}
       propertyPath: m_TagString
-      value: Gimmick
+      value: Platform
       objectReference: {fileID: 0}
     - target: {fileID: 3899767989378187027, guid: b96765201364344438e268d597398406, type: 3}
       propertyPath: m_LocalPosition.x
@@ -3438,6 +3438,7 @@ MonoBehaviour:
   PlatformContactCount: 0
   JumpCount: 0
   FallthroughPlatformDropCount: 0
+  DropPlatfromCount: 0
 --- !u!4 &660318545
 Transform:
   m_ObjectHideFlags: 0
@@ -5460,7 +5461,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1345004150821043533, guid: b96765201364344438e268d597398406, type: 3}
       propertyPath: m_TagString
-      value: Gimmick
+      value: Platform
       objectReference: {fileID: 0}
     - target: {fileID: 3899767989378187027, guid: b96765201364344438e268d597398406, type: 3}
       propertyPath: m_LocalPosition.x
@@ -6431,7 +6432,7 @@ PrefabInstance:
     - target: {fileID: 6310637493660529330, guid: 04b8e016db78ae74fb1909b7a6d78fd9, type: 3}
       propertyPath: m_Model
       value: 
-      objectReference: {fileID: 5022602860645237092, guid: 0d154d6d6baf8eb438c092a7a6b6545f, type: 3}
+      objectReference: {fileID: 5022602860645237092, guid: e9c78e7385e75884e8435d8a7b6f1fdc, type: 3}
     - target: {fileID: 6310637493660529330, guid: 04b8e016db78ae74fb1909b7a6d78fd9, type: 3}
       propertyPath: m_BehaviorType
       value: 2
@@ -6919,7 +6920,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1345004150821043533, guid: b96765201364344438e268d597398406, type: 3}
       propertyPath: m_TagString
-      value: Gimmick
+      value: Fallthrough
       objectReference: {fileID: 0}
     - target: {fileID: 3899767989378187027, guid: b96765201364344438e268d597398406, type: 3}
       propertyPath: m_LocalPosition.x
@@ -7836,7 +7837,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1345004150821043533, guid: b96765201364344438e268d597398406, type: 3}
       propertyPath: m_TagString
-      value: Gimmick
+      value: Fallthrough
       objectReference: {fileID: 0}
     - target: {fileID: 1345004150821043533, guid: b96765201364344438e268d597398406, type: 3}
       propertyPath: m_StaticEditorFlags
@@ -8686,7 +8687,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1345004150821043533, guid: b96765201364344438e268d597398406, type: 3}
       propertyPath: m_TagString
-      value: Gimmick
+      value: Platform
       objectReference: {fileID: 0}
     - target: {fileID: 3899767989378187027, guid: b96765201364344438e268d597398406, type: 3}
       propertyPath: m_LocalPosition.x
@@ -9669,7 +9670,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1345004150821043533, guid: b96765201364344438e268d597398406, type: 3}
       propertyPath: m_TagString
-      value: Gimmick
+      value: Platform
       objectReference: {fileID: 0}
     - target: {fileID: 3899767989378187027, guid: b96765201364344438e268d597398406, type: 3}
       propertyPath: m_LocalPosition.x
@@ -10531,7 +10532,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1345004150821043533, guid: b96765201364344438e268d597398406, type: 3}
       propertyPath: m_TagString
-      value: Gimmick
+      value: Fallthrough
       objectReference: {fileID: 0}
     - target: {fileID: 1345004150821043533, guid: b96765201364344438e268d597398406, type: 3}
       propertyPath: m_StaticEditorFlags
@@ -12077,7 +12078,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1345004150821043533, guid: b96765201364344438e268d597398406, type: 3}
       propertyPath: m_TagString
-      value: Gimmick
+      value: Fallthrough
       objectReference: {fileID: 0}
     - target: {fileID: 3899767989378187027, guid: b96765201364344438e268d597398406, type: 3}
       propertyPath: m_LocalPosition.x
@@ -12184,7 +12185,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1345004150821043533, guid: b96765201364344438e268d597398406, type: 3}
       propertyPath: m_TagString
-      value: Gimmick
+      value: Platform
       objectReference: {fileID: 0}
     - target: {fileID: 3899767989378187027, guid: b96765201364344438e268d597398406, type: 3}
       propertyPath: m_LocalPosition.x

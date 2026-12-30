@@ -18,8 +18,6 @@ public abstract class WizardAgentBase : Agent
     [HideInInspector] public Vector2 NextPlatform;
     [HideInInspector] public bool HasPlatform;
 
-    private GoalPositionSelecter positionSelecter;
-
     // éqÉNÉâÉXÇÃPresenterÇ©ÇÁèÓïÒÇéÊìæÇ∑ÇÈ
     protected abstract WizardModel WizardModel { get; }
     protected abstract Rigidbody2D WizardRigidbody { get; }
@@ -29,11 +27,15 @@ public abstract class WizardAgentBase : Agent
     protected abstract void InitializeWizard();
     protected abstract void ResetWizard();
 
+    //public int random;
+
+    //private GoalPositionSelecter selecter;
+
     public override void Initialize()
     {
         _startPosition = transform.position;
         InitializeWizard();
-        positionSelecter = GetComponent<GoalPositionSelecter>();
+        //selecter = GetComponent<GoalPositionSelecter>();
     }
 
     public override void OnEpisodeBegin()
@@ -45,16 +47,16 @@ public abstract class WizardAgentBase : Agent
         NextPlatform = Vector2.zero;
         HasPlatform = false;
 
+        int currentLesson = Mathf.RoundToInt(Academy.Instance.EnvironmentParameters.GetWithDefault("Lesson", 0));
+        //_environmentManager.SetEnvironmentByLesson(currentLesson);
+        _environmentManager.SetEnvironmentByLesson(4);
+
+        //random = Random.Range(0, 4);
+        //random = selecter.GetRandomIndex();
+        //_environmentManager.SetGoalFlagPosition(currentLesson);
+        
         AreaObjectManager.Instance.ResetGroup();
         UIManager.Instance.ResetUI();
-
-        int currentLesson = Mathf.RoundToInt(Academy.Instance.EnvironmentParameters.GetWithDefault("Lesson", 0));
-        _environmentManager.SetEnvironmentByLesson(currentLesson);
-        //_environmentManager.SetEnvironmentByLesson(0);
-
-        var random = Random.Range(0, 4);
-        //var random = positionSelecter.GetRandomIndex();
-        _environmentManager.SetGoalFlagPosition(random);
 
         areaStayStepsCounter.ResetStats();
 
@@ -110,7 +112,6 @@ public abstract class WizardAgentBase : Agent
 
     public void FinishEpisode()
     {
-        Debug.Log("Finish Episode");
         AgentEpisodeStats.Instance.SetRemainingHitPoint(
             WizardModel.Status.HitPoint
         );

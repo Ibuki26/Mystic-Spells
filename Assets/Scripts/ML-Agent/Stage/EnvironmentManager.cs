@@ -21,24 +21,24 @@ public class EnvironmentManager: MonoBehaviour
             case 1:
                 areaObjectManager.SetEnemiesActive(false);
                 areaObjectManager.SetItemsActive(false);
-                areaObjectManager.SetBlocksActive(false);
+                areaObjectManager.SetBlocksActive(true);
                 break;
             //穴、アイテム、ゴール
             case 2:
                 areaObjectManager.SetEnemiesActive(false);
-                areaObjectManager.SetItemsActive(true);
-                areaObjectManager.SetBlocksActive(false);
+                areaObjectManager.SetItemsActive(false);
+                areaObjectManager.SetBlocksActive(true);
                 break;
             //穴、敵、ゴール
             case 3:
-                areaObjectManager.SetEnemiesActive(true);
+                areaObjectManager.SetEnemiesActive(false);
                 areaObjectManager.SetItemsActive(false);
-                areaObjectManager.SetBlocksActive(false);
+                areaObjectManager.SetBlocksActive(true);
                 break;
             //穴、敵、アイテム、ゴール
             case 4:
-                areaObjectManager.SetEnemiesActive(true);
-                areaObjectManager.SetItemsActive(true);
+                areaObjectManager.SetEnemiesActive(false);
+                areaObjectManager.SetItemsActive(false);
                 areaObjectManager.SetBlocksActive(false);
                 break;
             //対応数値以外が出た時の対応
@@ -53,16 +53,19 @@ public class EnvironmentManager: MonoBehaviour
         switch (random)
         {
             case 0:
-                goalFlag.transform.position = new Vector3(43f, 7f, 0f);
+                goalFlag.transform.position = new Vector3(54f, 7f, 0f);
                 break;
             case 1:
-                goalFlag.transform.position = new Vector3(43f, -13f, 0f);
+                goalFlag.transform.position = new Vector3(38f, 7f, 0f);
                 break;
             case 2:
-                goalFlag.transform.position = new Vector3(-59f, 7f, 0f);
+                goalFlag.transform.position = new Vector3(24f, 7f, 0f);
                 break;
             case 3:
-                goalFlag.transform.position = new Vector3(-59f, -13f, 0f);
+                goalFlag.transform.position = new Vector3(-6f, 10f, 0f);
+                break;
+            case 4:
+                goalFlag.transform.position = new Vector3(-6f, 10f, 0f);
                 break;
             default:
                 Debug.LogWarning($"未対応のレッスン番号です: {random}");

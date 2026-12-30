@@ -3,7 +3,9 @@ using UnityEngine;
 public class Platform : Gimmick
 {
     [SerializeField] private Platform nextPlatform;
-
+    //[SerializeField] private WizardAgentBase agent;
+    //[SerializeField] private int num;
+ 
     private SpriteRenderer[] _spriteRenderers;
 
     public Vector2 NextPlatformPosition
@@ -28,6 +30,12 @@ public class Platform : Gimmick
     {
         base.ResetGimmick();
         SetSpriteRenderersColor(Color.white);
+        /*
+        if (agent.random == num)
+            gameObject.tag = "Platform";
+        else
+            gameObject.tag = "Fallthrough";
+        */
     }
 
     private void OnCollisionStay2D(Collision2D collision)
@@ -36,6 +44,8 @@ public class Platform : Gimmick
             if (!collision.gameObject.TryGetComponent<WizardAgentBase>(out var agent)) return;
 
             if (!collision.gameObject.TryGetComponent<WizardPresenterBase>(out var wizard)) return;
+
+            //if (agent.random != num) return;
 
             // è„Ç©ÇÁíÖínÇµÇΩèÍçáÇÃÇ›ïÒèVÇó^Ç¶ÇÈ
             for (int i = 0; i < collision.contactCount; i++)
