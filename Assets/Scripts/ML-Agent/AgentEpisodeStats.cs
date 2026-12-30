@@ -106,7 +106,7 @@ public class AgentEpisodeStats : SingletonMonoBehaviour<AgentEpisodeStats>
             }
         }
 
-        //CountEpisode();
+        CountEpisode();
     }
 
     private void CountEpisode()
