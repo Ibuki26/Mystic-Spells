@@ -52,7 +52,7 @@ public abstract class WizardAgentBase : Agent
         
         int currentLesson = Mathf.RoundToInt(Academy.Instance.EnvironmentParameters.GetWithDefault("Lesson", 0));
         //_environmentManager.SetEnvironmentByLesson(currentLesson);
-        _environmentManager.SetEnvironmentByLesson(4);
+        _environmentManager.SetEnvironmentByLesson(1);
 
         //random = Random.Range(0, 4);
         //random = selecter.GetRandomIndex();

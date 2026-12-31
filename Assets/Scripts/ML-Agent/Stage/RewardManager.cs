@@ -59,7 +59,7 @@ public class RewardManager : SingletonMonoBehaviour<RewardManager>
     {
         _gimmickCount = _areaObjectManager.GetGimmickCount();
         Debug.Log($"gimmick: {_gimmickCount}");
-        NewGimmcikContactReward = 0.5f / _gimmickCount;
+        NewGimmcikContactReward = 1f / _gimmickCount;
         Debug.Log($"NewGimmcikContactReward: {NewGimmcikContactReward}");
     }
 }

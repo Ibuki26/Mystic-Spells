@@ -17,7 +17,7 @@ EditorBuildSettings:
   - enabled: 0
     path: Assets/Scenes/Demo.unity
     guid: b70767d2364c9ac409ad2b71165114fe
-  - enabled: 1
+  - enabled: 0
     path: Assets/Scenes/TestStage/Stage1_1.unity
     guid: ffd4b000df380004f8993a8b672f9347
   - enabled: 0
@@ -26,6 +26,12 @@ EditorBuildSettings:
   - enabled: 0
     path: Assets/Scenes/TestStage/Stage3.unity
     guid: e4c5eb424473f1a448f131f198a72ea0
+  - enabled: 1
+    path: Assets/Scenes/TestStage/Stage4.unity
+    guid: ff102d8791f739f4d8362d27087721c4
+  - enabled: 0
+    path: Assets/Scenes/TestStage/Stage5.unity
+    guid: 81913710624313c448dca7880dab427d
   - enabled: 0
     path: Assets/Scenes/TestStage/Stage6.unity
     guid: 3f3b6b22060efe044a18126555fe0baf

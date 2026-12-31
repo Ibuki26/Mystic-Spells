@@ -20,7 +20,7 @@ public class EnvironmentManager: MonoBehaviour
             case 1:
                 areaObjectManager.SetEnemiesActive(false);
                 areaObjectManager.SetItemsActive(false);
-                areaObjectManager.SetBlocksActive(true);
+                areaObjectManager.SetBlocksActive(false);
                 break;
             //穴、アイテム、ゴール
             case 2:
