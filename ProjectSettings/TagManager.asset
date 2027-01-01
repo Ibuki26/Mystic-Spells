@@ -12,6 +12,7 @@ TagManager:
   - Magic
   - Platform
   - Fallthrough
+  - Touched
   layers:
   - Default
   - TransparentFX

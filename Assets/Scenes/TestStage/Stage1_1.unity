@@ -8594,6 +8594,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 61917508}
     - target: {fileID: 4347469407589423710, guid: 04b8e016db78ae74fb1909b7a6d78fd9, type: 3}
+      propertyPath: firstGoalPosition
+      value: 
+      objectReference: {fileID: 208558490}
+    - target: {fileID: 4347469407589423710, guid: 04b8e016db78ae74fb1909b7a6d78fd9, type: 3}
       propertyPath: _environmentManager
       value: 
       objectReference: {fileID: 374160172}
@@ -8604,7 +8608,7 @@ PrefabInstance:
     - target: {fileID: 6310637493660529330, guid: 04b8e016db78ae74fb1909b7a6d78fd9, type: 3}
       propertyPath: m_Model
       value: 
-      objectReference: {fileID: 5022602860645237092, guid: 99c41360f2678c64fb2c033358ae9c7f, type: 3}
+      objectReference: {fileID: 5022602860645237092, guid: 5644fe9df0f160346b35dddd874b208c, type: 3}
     - target: {fileID: 6310637493660529330, guid: 04b8e016db78ae74fb1909b7a6d78fd9, type: 3}
       propertyPath: m_BehaviorType
       value: 2

@@ -8,15 +8,20 @@ public abstract class WizardAgentBase : Agent
     private Vector3 _startPosition;
 
     [SerializeField] protected EnvironmentManager _environmentManager;
-    [SerializeField] private GoalFlag _goalFlag;
+    //[SerializeField] private GoalFlag _goalFlag;
     [SerializeField] private int AreaNumX;
     [SerializeField] private int AreaNumY;
 
     [SerializeField] private ShowRelative showRelative;
     [SerializeField] protected AreaStayStepsCounter areaStayStepsCounter;
 
-    [HideInInspector] public Vector2 NextPlatform;
-    [HideInInspector] public bool HasPlatform;
+    public Vector2 NextPlatform;
+    public bool HasPlatform;
+    public Vector2 GoalPosition;
+    public bool HasGoal = false;
+
+    [SerializeField] private Platform firstNextPlatform;
+    [SerializeField] private GoalFlag firstGoalPosition;
 
     // 子クラスのPresenterから情報を取得する
     protected abstract WizardModel WizardModel { get; }
@@ -43,9 +48,11 @@ public abstract class WizardAgentBase : Agent
         transform.position = _startPosition;
 
         ResetWizard();
-
-        NextPlatform = Vector2.zero;
-        HasPlatform = false;
+        
+        HasPlatform = firstNextPlatform != null;
+        NextPlatform = HasPlatform ? firstNextPlatform.transform.position : Vector3.zero;
+        HasGoal = firstGoalPosition != null;
+        GoalPosition = HasGoal ? firstGoalPosition.transform.position : Vector3.zero;
         
         AreaObjectManager.Instance.ResetGroup();
         UIManager.Instance.ResetUI();
@@ -66,6 +73,7 @@ public abstract class WizardAgentBase : Agent
     public override void CollectObservations(VectorSensor sensor)
     {
         // ゴールとの相対位置
+        /*
         Vector2 relativeGoal =
             _goalFlag.transform.position - transform.position;
 
@@ -78,13 +86,29 @@ public abstract class WizardAgentBase : Agent
             relativeGoal.y / (10f * AreaNumY), -1f, 1f);
 
         sensor.AddObservation(goalY);
+        */
+        sensor.AddObservation(HasGoal);
+
+        Vector2 relativeGoal =
+            new Vector2(GoalPosition.x - transform.position.x, GoalPosition.y - transform.position.y);
+
+        float goalX = Mathf.Clamp(
+            relativeGoal.x / (16f * AreaNumX), -1f, 1f);
+
+        sensor.AddObservation(HasGoal ? goalX : 0f);
+
+        float goalY = Mathf.Clamp(
+            relativeGoal.y / (10f * AreaNumY), -1f, 1f);
+
+        sensor.AddObservation(HasGoal ? goalY : 0f);
+
 
         // 次の足場との相対位置
         Vector2 relativePosition =
             NextPlatform - new Vector2(transform.position.x, transform.position.y);
 
-        float platformX = Mathf.Clamp(relativePosition.x / 16f, -1f, 1f);
-        float platformY = Mathf.Clamp(relativePosition.y / 10f, -1f, 1f);
+        float platformX = Mathf.Clamp(relativePosition.x / (16f * AreaNumX), -1f, 1f);
+        float platformY = Mathf.Clamp(relativePosition.y / (10f * AreaNumY), -1f, 1f);
 
         sensor.AddObservation(HasPlatform ? platformX : 0f);
         sensor.AddObservation(HasPlatform ? platformY : 0f);

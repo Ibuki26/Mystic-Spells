@@ -5,6 +5,7 @@ public class Platform : Gimmick
     [SerializeField] private Platform nextPlatform;
     //[SerializeField] private WizardAgentBase agent;
     //[SerializeField] private int num;
+    [SerializeField] private GoalFlag goalFlag;
  
     private SpriteRenderer[] _spriteRenderers;
 
@@ -20,6 +21,19 @@ public class Platform : Gimmick
     }
 
     public bool HasNextPlatform => nextPlatform != null;
+
+    public Vector2 GoalPosition
+    {
+        get
+        {
+            if (goalFlag  == null)
+                return Vector2.zero;
+
+            return goalFlag.transform.position;
+        }
+    }
+
+    public bool HasGoalPosition => goalFlag != null;
 
     public override void ManualStart()
     {
@@ -58,6 +72,8 @@ public class Platform : Gimmick
                     agent.HasPlatform = HasNextPlatform;
                     agent.NextPlatform = NextPlatformPosition;
                     wizard.FallPlaform = !HasNextPlatform;
+                    agent.GoalPosition = GoalPosition; 
+                    agent.HasGoal = HasGoalPosition;
 
                     if (_isTouched) return;
 
@@ -68,7 +84,7 @@ public class Platform : Gimmick
                     //色を変えて触れたことを分かりやすくする
                     SetSpriteRenderersColor(Color.black);
                     //Platformクラスに触れた回数を計測
-                    AgentEpisodeStats.Instance.CountDropPlatfromCount();
+                    AgentEpisodeStats.Instance.CountPlatformContact();
 
                     _isTouched = true;
                     return;

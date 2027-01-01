@@ -109,7 +109,7 @@ public abstract class WizardPresenterBase : MonoBehaviour
         HandleLanding();
         UpdateCeilingFlag();
 
-        CheckGroundToAgent();
+        //CheckGroundToAgent();
 
         var context = new WizardVelocityContext(
             _rb2d.linearVelocity,
@@ -352,12 +352,13 @@ public abstract class WizardPresenterBase : MonoBehaviour
         if (FallPlaform) return;
 
         bool grounded = _groundChecker.TryGetGroundTag("Ground");
-        bool fallthroughed = _groundChecker.TryGetGroundTag("Gimmick");
+        bool fallthroughed = _groundChecker.TryGetGroundTag("Platform");
 
         if (grounded && !fallthroughed)
         {
             Agent.AddReward(-0.01f);
             UIManager.Instance.AddLog("Fall Platform: -0.01", Color.blue);
+            AgentEpisodeStats.Instance.CountDropPlatfromCount();
 
             FallPlaform = true;
         }
