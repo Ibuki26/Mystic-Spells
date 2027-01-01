@@ -5377,6 +5377,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Platform
   nextPlatform: {fileID: 1621068287}
+  goalFlag: {fileID: 0}
 --- !u!4 &541796198 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4195286206156804666, guid: 81786cbcb361e43438d4d902463d2306, type: 3}
@@ -8603,6 +8604,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Platform
   nextPlatform: {fileID: 0}
+  goalFlag: {fileID: 208558490}
 --- !u!1 &922829060
 GameObject:
   m_ObjectHideFlags: 0
@@ -12282,6 +12284,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Platform
   nextPlatform: {fileID: 2036899638}
+  goalFlag: {fileID: 0}
 --- !u!1001 &1271696491
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -13922,6 +13925,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Platform
   nextPlatform: {fileID: 1963058961}
+  goalFlag: {fileID: 0}
 --- !u!1 &1424655876
 GameObject:
   m_ObjectHideFlags: 0
@@ -15840,6 +15844,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Platform
   nextPlatform: {fileID: 1898142366}
+  goalFlag: {fileID: 0}
 --- !u!1 &1628080637
 GameObject:
   m_ObjectHideFlags: 0
@@ -17994,6 +17999,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Platform
   nextPlatform: {fileID: 1270308223}
+  goalFlag: {fileID: 0}
 --- !u!114 &1900965566 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 1061780154850204674, guid: 81786cbcb361e43438d4d902463d2306, type: 3}
@@ -18258,6 +18264,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 1651376973}
     - target: {fileID: 4347469407589423710, guid: 04b8e016db78ae74fb1909b7a6d78fd9, type: 3}
+      propertyPath: firstNextPlatform
+      value: 
+      objectReference: {fileID: 1419994632}
+    - target: {fileID: 4347469407589423710, guid: 04b8e016db78ae74fb1909b7a6d78fd9, type: 3}
       propertyPath: _environmentManager
       value: 
       objectReference: {fileID: 766730686}
@@ -18268,7 +18278,7 @@ PrefabInstance:
     - target: {fileID: 6310637493660529330, guid: 04b8e016db78ae74fb1909b7a6d78fd9, type: 3}
       propertyPath: m_Model
       value: 
-      objectReference: {fileID: 5022602860645237092, guid: 99c41360f2678c64fb2c033358ae9c7f, type: 3}
+      objectReference: {fileID: 5022602860645237092, guid: 5644fe9df0f160346b35dddd874b208c, type: 3}
     - target: {fileID: 6310637493660529330, guid: 04b8e016db78ae74fb1909b7a6d78fd9, type: 3}
       propertyPath: m_BehaviorType
       value: 2
@@ -18586,6 +18596,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Platform
   nextPlatform: {fileID: 539327483}
+  goalFlag: {fileID: 0}
 --- !u!1001 &1970236169
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -19149,7 +19160,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3ec325f0350ba3448b9496ed015793e2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Platform
-  nextPlatform: {fileID: 2010083794}
+  nextPlatform: {fileID: 911589221}
+  goalFlag: {fileID: 0}
 --- !u!1 &2014115182
 GameObject:
   m_ObjectHideFlags: 0
@@ -19213,7 +19225,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3ec325f0350ba3448b9496ed015793e2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Platform
-  nextPlatform: {fileID: 0}
+  nextPlatform: {fileID: 2010083794}
+  goalFlag: {fileID: 0}
 --- !u!1001 &2045179361
 PrefabInstance:
   m_ObjectHideFlags: 0

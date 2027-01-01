@@ -111,6 +111,8 @@ public class AgentEpisodeStats : SingletonMonoBehaviour<AgentEpisodeStats>
 
     private void CountEpisode()
     {
+        if (!logOn) return;
+
         _episodeCount++;
 
         Debug.Log($"Episode Count: {_episodeCount}/{MaxEpisodeCount}");

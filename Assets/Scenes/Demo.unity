@@ -5106,6 +5106,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Platform
   nextPlatform: {fileID: 2106673210}
+  goalFlag: {fileID: 0}
 --- !u!114 &830865685 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 1061780154850204674, guid: 81786cbcb361e43438d4d902463d2306, type: 3}
@@ -6878,6 +6879,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Platform
   nextPlatform: {fileID: 2078362009}
+  goalFlag: {fileID: 0}
 --- !u!1001 &1070730205
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -11579,6 +11581,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Platform
   nextPlatform: {fileID: 1896218944}
+  goalFlag: {fileID: 0}
 --- !u!114 &1712561973 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 1061780154850204674, guid: 81786cbcb361e43438d4d902463d2306, type: 3}
@@ -13126,6 +13129,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Platform
   nextPlatform: {fileID: 2035544144}
+  goalFlag: {fileID: 0}
 --- !u!114 &1900965566 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 1061780154850204674, guid: 81786cbcb361e43438d4d902463d2306, type: 3}
@@ -14018,6 +14022,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Platform
   nextPlatform: {fileID: 0}
+  goalFlag: {fileID: 208558490}
 --- !u!114 &2038769695 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 1061780154850204674, guid: 81786cbcb361e43438d4d902463d2306, type: 3}
@@ -14161,6 +14166,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Platform
   nextPlatform: {fileID: 1707852300}
+  goalFlag: {fileID: 0}
 --- !u!1 &2104729375
 GameObject:
   m_ObjectHideFlags: 0
@@ -14230,6 +14236,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Platform
   nextPlatform: {fileID: 1065123458}
+  goalFlag: {fileID: 0}
 --- !u!1 &2116405086
 GameObject:
   m_ObjectHideFlags: 0
@@ -19357,6 +19364,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 1680194003}
     - target: {fileID: 4347469407589423710, guid: 04b8e016db78ae74fb1909b7a6d78fd9, type: 3}
+      propertyPath: firstNextPlatform
+      value: 
+      objectReference: {fileID: 830762682}
+    - target: {fileID: 4347469407589423710, guid: 04b8e016db78ae74fb1909b7a6d78fd9, type: 3}
       propertyPath: _environmentManager
       value: 
       objectReference: {fileID: 1686360833}
@@ -19367,10 +19378,10 @@ PrefabInstance:
     - target: {fileID: 6310637493660529330, guid: 04b8e016db78ae74fb1909b7a6d78fd9, type: 3}
       propertyPath: m_Model
       value: 
-      objectReference: {fileID: 5022602860645237092, guid: 99c41360f2678c64fb2c033358ae9c7f, type: 3}
+      objectReference: {fileID: 5022602860645237092, guid: 5644fe9df0f160346b35dddd874b208c, type: 3}
     - target: {fileID: 6310637493660529330, guid: 04b8e016db78ae74fb1909b7a6d78fd9, type: 3}
       propertyPath: m_BehaviorName
-      value: MysticSpellsTestToGoalDemo9
+      value: MysticSpellsTestToGoalDemo11
       objectReference: {fileID: 0}
     - target: {fileID: 6310637493660529330, guid: 04b8e016db78ae74fb1909b7a6d78fd9, type: 3}
       propertyPath: m_BehaviorType

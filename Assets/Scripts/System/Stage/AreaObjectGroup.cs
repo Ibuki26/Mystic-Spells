@@ -104,7 +104,7 @@ public class AreaObjectGroup : MonoBehaviour
             }
         }
         else
-            Debug.Log("Error 3");
+            Debug.Log($"Error 3 {name}");
     }
 
     //エリア内のアイテムのアクティブ状態を設定する
